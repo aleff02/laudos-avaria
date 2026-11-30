@@ -1,0 +1,28 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261130-NN85",
+ "dataHora": "2026-11-30T16:44:04.126Z",
+ "placa": "UBC4C17",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Michael",
+ "obs": "",
+ "avarias": [
+  {
+   "peca": "Elétrica",
+   "categoria": "Elétrica",
+   "fornecedor": "Elétrica",
+   "tipo": "Trava / alarme",
+   "severidade": "Moderada",
+   "motivo": "Desgaste natural",
+   "descricao": "Máquina de vidro traseiro quebrada",
+   "fotos": [
+    "fotos/2026-11/UBC4C17_LA-261130-NN85_1-1.webp",
+    "fotos/2026-11/UBC4C17_LA-261130-NN85_1-2.webp"
+   ],
+   "id": "LA-261130-NN85-1",
+   "status": "Pendente"
+  }
+ ]
+}
