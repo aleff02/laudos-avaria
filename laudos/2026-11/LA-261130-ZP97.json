@@ -1,0 +1,27 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261130-ZP97",
+ "dataHora": "2026-11-30T19:07:56.707Z",
+ "placa": "UBS4E71",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Thiago",
+ "obs": "Moretti",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Impede a locação",
+   "descricao": "Colisão frontal",
+   "fotos": [
+    "fotos/2026-11/UBS4E71_LA-261130-ZP97_1-1.webp"
+   ],
+   "id": "LA-261130-ZP97-1",
+   "status": "Pendente"
+  }
+ ]
+}
