@@ -1,0 +1,30 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261130-KBXC",
+ "dataHora": "2026-11-30T13:49:41.065Z",
+ "placa": "TXS0E52",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "48143",
+ "responsavel": "Felipe Leão",
+ "obs": "Veiculo no l4 direcionado para JMC",
+ "avarias": [
+  {
+   "peca": "Porta traseira direita",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Amassado",
+   "severidade": "Leve",
+   "motivo": "Impede a locação",
+   "descricao": "Avaria causada por Free-lancer \nRisco porta traseira ld",
+   "fotos": [
+    "fotos/2026-11/TXS0E52_LA-261130-KBXC_1-1.webp",
+    "fotos/2026-11/TXS0E52_LA-261130-KBXC_1-2.webp",
+    "fotos/2026-11/TXS0E52_LA-261130-KBXC_1-3.webp",
+    "fotos/2026-11/TXS0E52_LA-261130-KBXC_1-4.webp"
+   ],
+   "id": "LA-261130-KBXC-1",
+   "status": "Pendente"
+  }
+ ]
+}
