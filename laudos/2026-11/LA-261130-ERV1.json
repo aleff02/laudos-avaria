@@ -1,0 +1,27 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261130-ERV1",
+ "dataHora": "2026-11-30T14:25:17.842Z",
+ "placa": "FUO6G63",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Thiago",
+ "obs": "",
+ "avarias": [
+  {
+   "peca": "Mecânica",
+   "categoria": "Mecânica",
+   "fornecedor": "Mecânica",
+   "tipo": "Luz de motor no painel",
+   "severidade": "Leve",
+   "motivo": "Impede a locação",
+   "descricao": "Luz de injeção e falhando",
+   "fotos": [
+    "fotos/2026-11/FUO6G63_LA-261130-ERV1_1-1.webp"
+   ],
+   "id": "LA-261130-ERV1-1",
+   "status": "Pendente"
+  }
+ ]
+}
