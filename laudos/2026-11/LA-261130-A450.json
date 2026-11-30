@@ -1,0 +1,27 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261130-A450",
+ "dataHora": "2026-11-30T15:03:14.390Z",
+ "placa": "TJS2G67",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Thiago",
+ "obs": "Garantia LLT",
+ "avarias": [
+  {
+   "peca": "Mecânica",
+   "categoria": "Mecânica",
+   "fornecedor": "Mecânica",
+   "tipo": "Câmbio / embreagem",
+   "severidade": "Moderada",
+   "motivo": "Impede a locação",
+   "descricao": "Embreagem",
+   "fotos": [
+    "fotos/2026-11/TJS2G67_LA-261130-A450_1-1.webp"
+   ],
+   "id": "LA-261130-A450-1",
+   "status": "Pendente"
+  }
+ ]
+}
