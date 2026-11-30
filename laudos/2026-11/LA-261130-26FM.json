@@ -1,0 +1,29 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261130-26FM",
+ "dataHora": "2026-11-30T14:20:42.464Z",
+ "placa": "TBI9H02",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Alex Prado",
+ "obs": "",
+ "avarias": [
+  {
+   "peca": "Porta dianteira direita",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Riscado",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "Portas lado direito e porta lado esquerdo",
+   "fotos": [
+    "fotos/2026-11/TBI9H02_LA-261130-26FM_1-1.webp",
+    "fotos/2026-11/TBI9H02_LA-261130-26FM_1-2.webp",
+    "fotos/2026-11/TBI9H02_LA-261130-26FM_1-3.webp"
+   ],
+   "id": "LA-261130-26FM-1",
+   "status": "Pendente"
+  }
+ ]
+}
