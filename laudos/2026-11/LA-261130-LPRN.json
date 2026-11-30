@@ -1,0 +1,28 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261130-LPRN",
+ "dataHora": "2026-11-30T14:23:43.998Z",
+ "placa": "UCF5H60",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Thiago",
+ "obs": "",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Impede a locação",
+   "descricao": "Lateral L/D amassada, lanterna traseira quebrada e para-choque traseiro ralado",
+   "fotos": [
+    "fotos/2026-11/UCF5H60_LA-261130-LPRN_1-1.webp",
+    "fotos/2026-11/UCF5H60_LA-261130-LPRN_1-2.webp"
+   ],
+   "id": "LA-261130-LPRN-1",
+   "status": "Pendente"
+  }
+ ]
+}
