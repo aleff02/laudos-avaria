@@ -1,0 +1,69 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261130-CB6V",
+ "dataHora": "2026-11-30T18:04:25.615Z",
+ "placa": "UBY3I33",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "8105",
+ "responsavel": "Felipe Leão",
+ "obs": "Colisão lateral esquerda",
+ "avarias": [
+  {
+   "peca": "Farol direito",
+   "categoria": "Iluminação",
+   "fornecedor": "Iluminação (faróis/lanternas)",
+   "tipo": "Quebrado",
+   "severidade": "Moderada",
+   "motivo": "Estética / imagem",
+   "descricao": "Risco no farol, encaixe quebrado.",
+   "fotos": [
+    "fotos/2026-11/UBY3I33_LA-261130-CB6V_1-1.webp",
+    "fotos/2026-11/UBY3I33_LA-261130-CB6V_1-2.webp"
+   ],
+   "id": "LA-261130-CB6V-1",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Para-choque dianteiro",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Ralado",
+   "severidade": "Moderada",
+   "motivo": "Estética / imagem",
+   "descricao": "Parachoque arranhado",
+   "fotos": [
+    "fotos/2026-11/UBY3I33_LA-261130-CB6V_2-1.webp",
+    "fotos/2026-11/UBY3I33_LA-261130-CB6V_2-2.webp"
+   ],
+   "id": "LA-261130-CB6V-2",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Capô",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Amassado",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "Capo amassado",
+   "fotos": [],
+   "id": "LA-261130-CB6V-3",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Capô",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Amassado",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "Capo amassado",
+   "fotos": [
+    "fotos/2026-11/UBY3I33_LA-261130-CB6V_4-1.webp"
+   ],
+   "id": "LA-261130-CB6V-4",
+   "status": "Pendente"
+  }
+ ]
+}
