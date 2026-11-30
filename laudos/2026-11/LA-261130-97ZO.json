@@ -1,0 +1,29 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261130-97ZO",
+ "dataHora": "2026-11-30T12:55:00.826Z",
+ "placa": "UBY3I33",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "8105",
+ "responsavel": "Alex Prado",
+ "obs": "",
+ "avarias": [
+  {
+   "peca": "Farol direito",
+   "categoria": "Iluminação",
+   "fornecedor": "Iluminação (faróis/lanternas)",
+   "tipo": "Quebrado",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança), Estética / imagem",
+   "descricao": "Parachoque, capo, farol, palama direito",
+   "fotos": [
+    "fotos/2026-11/UBY3I33_LA-261130-97ZO_1-1.webp",
+    "fotos/2026-11/UBY3I33_LA-261130-97ZO_1-2.webp",
+    "fotos/2026-11/UBY3I33_LA-261130-97ZO_1-3.webp"
+   ],
+   "id": "LA-261130-97ZO-1",
+   "status": "Pendente"
+  }
+ ]
+}
