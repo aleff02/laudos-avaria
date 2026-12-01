@@ -1,0 +1,27 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261201-OFL1",
+ "dataHora": "2026-12-01T19:02:24.259Z",
+ "placa": "UAS5J43",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "42661",
+ "responsavel": "Alex Prado",
+ "obs": "",
+ "avarias": [
+  {
+   "peca": "Para-brisa",
+   "categoria": "Vidros",
+   "fornecedor": "Vidros",
+   "tipo": "Trinca",
+   "severidade": "Moderada",
+   "motivo": "Risco à segurança, Impede a locação, Avaria de cliente (cobrança)",
+   "descricao": "Parabrisa trincado",
+   "fotos": [
+    "fotos/2026-12/UAS5J43_LA-261201-OFL1_1-1.webp"
+   ],
+   "id": "LA-261201-OFL1-1",
+   "status": "Pendente"
+  }
+ ]
+}
