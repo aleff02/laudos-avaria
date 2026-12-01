@@ -1,0 +1,43 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261201-XXMP",
+ "dataHora": "2026-12-01T13:16:49.620Z",
+ "placa": "UAS3I69",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "24184",
+ "responsavel": "Felipe Leão",
+ "obs": "Elétrica Menezes",
+ "avarias": [
+  {
+   "peca": "Farol esquerdo",
+   "categoria": "Iluminação",
+   "fornecedor": "Iluminação (faróis/lanternas)",
+   "tipo": "Queimado",
+   "severidade": "Leve",
+   "motivo": "Impede a locação",
+   "descricao": "Não chega sinal positivo no saquete lâmpada lanterna 1 polo e sem lâmpada",
+   "fotos": [
+    "fotos/2026-12/UAS3I69_LA-261201-XXMP_1-1.webp",
+    "fotos/2026-12/UAS3I69_LA-261201-XXMP_1-2.webp",
+    "fotos/2026-12/UAS3I69_LA-261201-XXMP_1-3.webp"
+   ],
+   "id": "LA-261201-XXMP-1",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Farol direito",
+   "categoria": "Iluminação",
+   "fornecedor": "Iluminação (faróis/lanternas)",
+   "tipo": "Queimado",
+   "severidade": "Leve",
+   "motivo": "Impede a locação",
+   "descricao": "Lâmpada lanterna",
+   "fotos": [
+    "fotos/2026-12/UAS3I69_LA-261201-XXMP_2-1.webp"
+   ],
+   "id": "LA-261201-XXMP-2",
+   "status": "Pendente"
+  }
+ ]
+}
