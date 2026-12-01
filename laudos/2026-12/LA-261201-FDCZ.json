@@ -1,0 +1,28 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261201-FDCZ",
+ "dataHora": "2026-12-01T17:30:30.030Z",
+ "placa": "UVX8J72",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Michael",
+ "obs": "",
+ "avarias": [
+  {
+   "peca": "Lanterna esquerda",
+   "categoria": "Iluminação",
+   "fornecedor": "Iluminação (faróis/lanternas)",
+   "tipo": "Quebrado",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "Lanterna traseira esquerda quebrada e lateral amassada",
+   "fotos": [
+    "fotos/2026-12/UVX8J72_LA-261201-FDCZ_1-1.webp",
+    "fotos/2026-12/UVX8J72_LA-261201-FDCZ_1-2.webp"
+   ],
+   "id": "LA-261201-FDCZ-1",
+   "status": "Pendente"
+  }
+ ]
+}
