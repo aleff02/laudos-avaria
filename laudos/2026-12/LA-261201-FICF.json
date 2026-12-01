@@ -1,0 +1,29 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261201-FICF",
+ "dataHora": "2026-12-01T18:21:24.459Z",
+ "placa": "UAX4B40",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Michael",
+ "obs": "Fornecedor 2002 hp",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Leve",
+   "motivo": "Estética / imagem",
+   "descricao": "Porta do motorista amassada",
+   "fotos": [
+    "fotos/2026-12/UAX4B40_LA-261201-FICF_1-1.webp",
+    "fotos/2026-12/UAX4B40_LA-261201-FICF_1-2.webp",
+    "fotos/2026-12/UAX4B40_LA-261201-FICF_1-3.webp"
+   ],
+   "id": "LA-261201-FICF-1",
+   "status": "Pendente"
+  }
+ ]
+}
