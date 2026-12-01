@@ -1,0 +1,28 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261201-TUI3",
+ "dataHora": "2026-12-01T19:23:19.068Z",
+ "placa": "UAY0I32",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "39148",
+ "responsavel": "Felipe Leão",
+ "obs": "Veiculo sendo direcionado para Menezes",
+ "avarias": [
+  {
+   "peca": "Elétrica",
+   "categoria": "Elétrica",
+   "fornecedor": "Elétrica",
+   "tipo": "Luz de alerta no painel",
+   "severidade": "Leve",
+   "motivo": "Impede a locação",
+   "descricao": "Luz injeçã, anti poluição",
+   "fotos": [
+    "fotos/2026-12/UAY0I32_LA-261201-TUI3_1-1.webp",
+    "fotos/2026-12/UAY0I32_LA-261201-TUI3_1-2.webp"
+   ],
+   "id": "LA-261201-TUI3-1",
+   "status": "Pendente"
+  }
+ ]
+}
