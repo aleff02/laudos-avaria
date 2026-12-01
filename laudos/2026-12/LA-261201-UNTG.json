@@ -1,0 +1,28 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261201-UNTG",
+ "dataHora": "2026-12-01T19:53:23.819Z",
+ "placa": "UBP0G71",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Michael",
+ "obs": "",
+ "avarias": [
+  {
+   "peca": "Elétrica",
+   "categoria": "Elétrica",
+   "fornecedor": "Elétrica",
+   "tipo": "Luz de alerta no painel",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "Km 43383 \nLuz de injeção acesa",
+   "fotos": [
+    "fotos/2026-12/UBP0G71_LA-261201-UNTG_1-1.webp",
+    "fotos/2026-12/UBP0G71_LA-261201-UNTG_1-2.webp"
+   ],
+   "id": "LA-261201-UNTG-1",
+   "status": "Pendente"
+  }
+ ]
+}
