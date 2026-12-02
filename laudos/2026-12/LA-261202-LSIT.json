@@ -1,0 +1,55 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261202-LSIT",
+ "dataHora": "2026-12-02T11:30:09.650Z",
+ "placa": "EOO8C42",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Alex Prado",
+ "obs": "",
+ "avarias": [
+  {
+   "peca": "Para-choque dianteiro",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Quebrado / trincado",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "Parachoque",
+   "fotos": [
+    "fotos/2026-12/EOO8C42_LA-261202-LSIT_1-1.webp"
+   ],
+   "id": "LA-261202-LSIT-1",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Capô",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Peça solta ou faltando",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "Capo amassado",
+   "fotos": [
+    "fotos/2026-12/EOO8C42_LA-261202-LSIT_2-1.webp"
+   ],
+   "id": "LA-261202-LSIT-2",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Farol direito",
+   "categoria": "Iluminação",
+   "fornecedor": "Iluminação (faróis/lanternas)",
+   "tipo": "Quebrado",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "Farol quebrado",
+   "fotos": [
+    "fotos/2026-12/EOO8C42_LA-261202-LSIT_3-1.webp"
+   ],
+   "id": "LA-261202-LSIT-3",
+   "status": "Pendente"
+  }
+ ]
+}
