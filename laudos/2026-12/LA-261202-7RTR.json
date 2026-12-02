@@ -1,0 +1,27 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261202-7RTR",
+ "dataHora": "2026-12-02T11:40:30.052Z",
+ "placa": "UQY2H07",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "3720",
+ "responsavel": "Alex Prado",
+ "obs": "",
+ "avarias": [
+  {
+   "peca": "Para-brisa",
+   "categoria": "Vidros",
+   "fornecedor": "Vidros",
+   "tipo": "Trinca",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "Parabrisa trincado",
+   "fotos": [
+    "fotos/2026-12/UQY2H07_LA-261202-7RTR_1-1.webp"
+   ],
+   "id": "LA-261202-7RTR-1",
+   "status": "Pendente"
+  }
+ ]
+}
