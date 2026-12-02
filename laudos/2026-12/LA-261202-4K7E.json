@@ -1,0 +1,25 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261202-4K7E",
+ "dataHora": "2026-12-02T13:23:40.495Z",
+ "placa": "UBW8B49",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Felipe Leão",
+ "obs": "",
+ "avarias": [
+  {
+   "peca": "Elétrica",
+   "categoria": "Elétrica",
+   "fornecedor": "Elétrica",
+   "tipo": "Vidro elétrico",
+   "severidade": "Leve",
+   "motivo": "Impede a locação",
+   "descricao": "Botão vidro lado motorista nao correspondente aos comando de subir e descer corretamente",
+   "fotos": [],
+   "id": "LA-261202-4K7E-1",
+   "status": "Pendente"
+  }
+ ]
+}
