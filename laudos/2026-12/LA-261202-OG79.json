@@ -1,0 +1,29 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261202-OG79",
+ "dataHora": "2026-12-02T18:32:53.878Z",
+ "placa": "TJC7I98",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Thiago",
+ "obs": "2002 Hp",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Leve",
+   "motivo": "Impede a locação",
+   "descricao": "Porta traseira L/D, lateral L/D e L/E",
+   "fotos": [
+    "fotos/2026-12/TJC7I98_LA-261202-OG79_1-1.webp",
+    "fotos/2026-12/TJC7I98_LA-261202-OG79_1-2.webp",
+    "fotos/2026-12/TJC7I98_LA-261202-OG79_1-3.webp"
+   ],
+   "id": "LA-261202-OG79-1",
+   "status": "Pendente"
+  }
+ ]
+}
