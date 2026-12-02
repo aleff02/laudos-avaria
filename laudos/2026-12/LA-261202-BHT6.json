@@ -1,0 +1,27 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261202-BHT6",
+ "dataHora": "2026-12-02T13:12:20.273Z",
+ "placa": "UVW9I01",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Felipe Leão",
+ "obs": "Cliente travou o banco do motorista",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Leve",
+   "motivo": "Impede a locação",
+   "descricao": "Banco motorista travado",
+   "fotos": [
+    "fotos/2026-12/UVW9I01_LA-261202-BHT6_1-1.webp"
+   ],
+   "id": "LA-261202-BHT6-1",
+   "status": "Pendente"
+  }
+ ]
+}
