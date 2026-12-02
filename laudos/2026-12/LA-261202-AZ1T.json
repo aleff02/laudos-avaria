@@ -1,0 +1,27 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261202-AZ1T",
+ "dataHora": "2026-12-02T15:57:53.034Z",
+ "placa": "UAX1D02",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Felipe Leão",
+ "obs": "Veiculo com luz de injeção e aquecimento de velas",
+ "avarias": [
+  {
+   "peca": "Elétrica",
+   "categoria": "Elétrica",
+   "fornecedor": "Elétrica",
+   "tipo": "Luz de alerta no painel",
+   "severidade": "Leve",
+   "motivo": "Impede a locação",
+   "descricao": "Luz injeção e aquecimento de vela",
+   "fotos": [
+    "fotos/2026-12/UAX1D02_LA-261202-AZ1T_1-1.webp"
+   ],
+   "id": "LA-261202-AZ1T-1",
+   "status": "Pendente"
+  }
+ ]
+}
