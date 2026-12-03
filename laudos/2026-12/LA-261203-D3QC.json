@@ -1,0 +1,52 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261203-D3QC",
+ "dataHora": "2026-12-03T19:36:22.759Z",
+ "placa": "UCE7B16",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Alex Prado",
+ "obs": "",
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "REVOLUTION",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UCE7B16_LA-261203-D3QC_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UCE7B16_LA-261203-D3QC_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UCE7B16_LA-261203-D3QC_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UCE7B16_LA-261203-D3QC_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/UCE7B16_LA-261203-D3QC_o-5.webp"
+  },
+  {
+   "pos": "Foto extra 2",
+   "foto": "fotos/2026-12/UCE7B16_LA-261203-D3QC_o-6.webp"
+  },
+  {
+   "pos": "Foto extra 3",
+   "foto": "fotos/2026-12/UCE7B16_LA-261203-D3QC_o-7.webp"
+  },
+  {
+   "pos": "Foto extra 4",
+   "foto": "fotos/2026-12/UCE7B16_LA-261203-D3QC_o-8.webp"
+  }
+ ]
+}
