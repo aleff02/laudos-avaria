@@ -1,0 +1,28 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261203-9Q7F",
+ "dataHora": "2026-12-03T18:05:40.332Z",
+ "placa": "TKC3C91",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Thiago",
+ "obs": "Menezes",
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Mecânica",
+   "categoria": "Mecânica",
+   "fornecedor": "Mecânica",
+   "tipo": "Luz de motor no painel",
+   "severidade": "Leve",
+   "motivo": "Impede a locação",
+   "descricao": "Luz de injeção",
+   "fotos": [
+    "fotos/2026-12/TKC3C91_LA-261203-9Q7F_1-1.webp"
+   ],
+   "id": "LA-261203-9Q7F-1",
+   "status": "Pendente"
+  }
+ ]
+}
