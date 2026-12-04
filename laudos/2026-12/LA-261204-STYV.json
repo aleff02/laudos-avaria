@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261204-STYV",
+ "dataHora": "2026-12-04T15:54:06.152Z",
+ "placa": "UBA3B74",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Alex Prado",
+ "obs": "",
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "CENTRO AUTOMOTIVO MENEZES",
+  "categoria": "Mecânica"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UBA3B74_LA-261204-STYV_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UBA3B74_LA-261204-STYV_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UBA3B74_LA-261204-STYV_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UBA3B74_LA-261204-STYV_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/UBA3B74_LA-261204-STYV_o-5.webp"
+  }
+ ]
+}
