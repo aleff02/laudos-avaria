@@ -1,0 +1,46 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261208-3THW",
+ "dataHora": "2026-12-08T11:11:14.588Z",
+ "placa": "UBW8H62",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "2646",
+ "responsavel": "Alex Prado",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBW8H62_LA-261208-3THW_placa.webp",
+  "hodometro": "fotos/2026-12/UBW8H62_LA-261208-3THW_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "REGINALDO RODRIGUES SIQUEIRA-ME",
+  "categoria": "Outros",
+  "justificativa": "Outro motivo",
+  "justificativaTexto": "Miolo avariado"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UBW8H62_LA-261208-3THW_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UBW8H62_LA-261208-3THW_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UBW8H62_LA-261208-3THW_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UBW8H62_LA-261208-3THW_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/UBW8H62_LA-261208-3THW_o-5.webp"
+  }
+ ]
+}
