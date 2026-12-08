@@ -1,0 +1,74 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261208-ZCBX",
+ "dataHora": "2026-12-08T13:43:50.584Z",
+ "placa": "VDC4A84",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "148",
+ "responsavel": "Felipe Leão",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/VDC4A84_LA-261208-ZCBX_placa.webp",
+  "hodometro": "fotos/2026-12/VDC4A84_LA-261208-ZCBX_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Lateral traseira direita",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Amassado",
+   "severidade": "Grave",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/VDC4A84_LA-261208-ZCBX_1-1.webp",
+    "fotos/2026-12/VDC4A84_LA-261208-ZCBX_1-2.webp",
+    "fotos/2026-12/VDC4A84_LA-261208-ZCBX_1-3.webp"
+   ],
+   "id": "LA-261208-ZCBX-1",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Para-choque traseiro",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Riscado",
+   "severidade": "Leve",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/VDC4A84_LA-261208-ZCBX_2-1.webp"
+   ],
+   "id": "LA-261208-ZCBX-2",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Porta traseira direita",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Amassado",
+   "severidade": "Grave",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "",
+   "fotos": [],
+   "id": "LA-261208-ZCBX-3",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Porta traseira direita",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Amassado",
+   "severidade": "Grave",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/VDC4A84_LA-261208-ZCBX_4-1.webp"
+   ],
+   "id": "LA-261208-ZCBX-4",
+   "status": "Pendente"
+  }
+ ]
+}
