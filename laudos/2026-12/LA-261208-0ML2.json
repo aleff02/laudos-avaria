@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261208-0ML2",
+ "dataHora": "2026-12-08T13:42:42.349Z",
+ "placa": "TBI7I04",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "64794",
+ "responsavel": "Valter",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TBI7I04_LA-261208-0ML2_placa.webp",
+  "hodometro": "fotos/2026-12/TBI7I04_LA-261208-0ML2_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "JC PRIME",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TBI7I04_LA-261208-0ML2_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TBI7I04_LA-261208-0ML2_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TBI7I04_LA-261208-0ML2_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TBI7I04_LA-261208-0ML2_o-4.webp"
+  }
+ ]
+}
