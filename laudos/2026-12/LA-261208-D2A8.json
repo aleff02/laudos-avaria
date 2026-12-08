@@ -1,0 +1,30 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261208-D2A8",
+ "dataHora": "2026-12-08T16:30:02.398Z",
+ "placa": "UAY8F91",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Michael",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UAY8F91_LA-261208-D2A8_placa.webp",
+  "hodometro": "fotos/2026-12/UAY8F91_LA-261208-D2A8_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Mecânica",
+   "categoria": "Mecânica",
+   "fornecedor": "Mecânica",
+   "tipo": "Luz de motor no painel",
+   "severidade": "Moderada",
+   "motivo": "Desgaste natural",
+   "descricao": "Acendendo luz do óleo e cheiro de combustível no óleo",
+   "fotos": [],
+   "id": "LA-261208-D2A8-1",
+   "status": "Pendente"
+  }
+ ]
+}
