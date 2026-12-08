@@ -1,0 +1,44 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261208-342Z",
+ "dataHora": "2026-12-08T13:34:21.879Z",
+ "placa": "UBT8E26",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "14293",
+ "responsavel": "Felipe Leão",
+ "obs": "Veiculo com diversas avaria de funilaria, sem placa dianteira, sem estepe e sem botao da mala",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBT8E26_LA-261208-342Z_placa.webp",
+  "hodometro": "fotos/2026-12/UBT8E26_LA-261208-342Z_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "MORETTI SOLUCOES AUTOMOTIVA",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UBT8E26_LA-261208-342Z_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UBT8E26_LA-261208-342Z_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UBT8E26_LA-261208-342Z_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UBT8E26_LA-261208-342Z_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/UBT8E26_LA-261208-342Z_o-5.webp"
+  }
+ ]
+}
