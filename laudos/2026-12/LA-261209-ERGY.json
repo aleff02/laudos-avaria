@@ -1,0 +1,52 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261209-ERGY",
+ "dataHora": "2026-12-09T11:49:18.872Z",
+ "placa": "UBZ9G21",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "22177",
+ "responsavel": "Alex Prado",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBZ9G21_LA-261209-ERGY_placa.webp",
+  "hodometro": "fotos/2026-12/UBZ9G21_LA-261209-ERGY_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "J.M.C",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UBZ9G21_LA-261209-ERGY_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UBZ9G21_LA-261209-ERGY_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UBZ9G21_LA-261209-ERGY_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UBZ9G21_LA-261209-ERGY_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/UBZ9G21_LA-261209-ERGY_o-5.webp"
+  },
+  {
+   "pos": "Foto extra 2",
+   "foto": "fotos/2026-12/UBZ9G21_LA-261209-ERGY_o-6.webp"
+  },
+  {
+   "pos": "Foto extra 3",
+   "foto": "fotos/2026-12/UBZ9G21_LA-261209-ERGY_o-7.webp"
+  }
+ ]
+}
