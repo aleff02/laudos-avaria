@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261209-P8FZ",
+ "dataHora": "2026-12-09T19:10:04.268Z",
+ "placa": "TIS3D74",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Michael",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TIS3D74_LA-261209-P8FZ_placa.webp",
+  "hodometro": "fotos/2026-12/TIS3D74_LA-261209-P8FZ_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Estética / imagem",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/TIS3D74_LA-261209-P8FZ_1-1.webp"
+   ],
+   "id": "LA-261209-P8FZ-1",
+   "status": "Pendente"
+  }
+ ]
+}
