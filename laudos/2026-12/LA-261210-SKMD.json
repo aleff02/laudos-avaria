@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261210-SKMD",
+ "dataHora": "2026-12-10T15:17:06.272Z",
+ "placa": "UBM1B42",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Thiago",
+ "obs": "Para-choque dianteiro, paralama",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBM1B42_LA-261210-SKMD_placa.webp",
+  "hodometro": "fotos/2026-12/UBM1B42_LA-261210-SKMD_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Interna",
+ "oficina": {
+  "nome": "JC PRIME",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UBM1B42_LA-261210-SKMD_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UBM1B42_LA-261210-SKMD_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UBM1B42_LA-261210-SKMD_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UBM1B42_LA-261210-SKMD_o-4.webp"
+  }
+ ]
+}
