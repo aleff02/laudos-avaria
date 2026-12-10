@@ -1,0 +1,42 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261210-QD6I",
+ "dataHora": "2026-12-10T19:18:10.832Z",
+ "placa": "TBS8B19",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Felipe Leão",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TBS8B19_LA-261210-QD6I_placa.webp",
+  "hodometro": "fotos/2026-12/TBS8B19_LA-261210-QD6I_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "FAROL COM INFILTRAÇÃO",
+  "categoria": "Outros",
+  "justificativa": "Recusa da Victore",
+  "justificativaTexto": "Não faz serviço de funilaria"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TBS8B19_LA-261210-QD6I_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TBS8B19_LA-261210-QD6I_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TBS8B19_LA-261210-QD6I_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TBS8B19_LA-261210-QD6I_o-4.webp"
+  }
+ ]
+}
