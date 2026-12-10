@@ -1,0 +1,35 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261210-0PRZ",
+ "dataHora": "2026-12-10T16:50:18.609Z",
+ "placa": "TDS3F66",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Felipe Leão",
+ "obs": "Veiculo direcionado para Menezes com forte barulho no motor \nL",
+ "fotosId": {
+  "placa": "fotos/2026-12/TDS3F66_LA-261210-0PRZ_placa.webp",
+  "hodometro": "fotos/2026-12/TDS3F66_LA-261210-0PRZ_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Mecânica",
+   "categoria": "Mecânica",
+   "fornecedor": "Mecânica",
+   "tipo": "Barulho anormal",
+   "severidade": "Grave",
+   "motivo": "Risco à segurança, Impede a locação",
+   "descricao": "Veiculo com forte barulho ao ligar motor \nDireção estralando \nFreio ruim",
+   "fotos": [
+    "fotos/2026-12/TDS3F66_LA-261210-0PRZ_1-1.webp",
+    "fotos/2026-12/TDS3F66_LA-261210-0PRZ_1-2.webp",
+    "fotos/2026-12/TDS3F66_LA-261210-0PRZ_1-3.webp",
+    "fotos/2026-12/TDS3F66_LA-261210-0PRZ_1-4.webp"
+   ],
+   "id": "LA-261210-0PRZ-1",
+   "status": "Pendente"
+  }
+ ]
+}
