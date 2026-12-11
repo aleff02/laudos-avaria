@@ -1,0 +1,44 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-EFZ4",
+ "dataHora": "2026-12-11T14:37:10.434Z",
+ "placa": "TBI9F90",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "54010",
+ "responsavel": "Ana Carolina Santos",
+ "obs": "Lanterna traseira queimada e cliente reclamou do freio",
+ "fotosId": {
+  "placa": "fotos/2026-12/TBI9F90_LA-261211-EFZ4_placa.jpg",
+  "hodometro": "fotos/2026-12/TBI9F90_LA-261211-EFZ4_hodometro.jpg"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "LANTERNA TRASEIRA QUEBRADA E CLIENTE RECLAMOU DO FREIO",
+  "categoria": ""
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TBI9F90_LA-261211-EFZ4_o-1.jpg"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TBI9F90_LA-261211-EFZ4_o-2.jpg"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TBI9F90_LA-261211-EFZ4_o-3.jpg"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TBI9F90_LA-261211-EFZ4_o-4.jpg"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/TBI9F90_LA-261211-EFZ4_o-5.jpg"
+  }
+ ]
+}
