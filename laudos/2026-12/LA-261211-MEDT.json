@@ -1,0 +1,72 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-MEDT",
+ "dataHora": "2026-12-11T16:39:24.447Z",
+ "placa": "TJO2E26",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "85995",
+ "responsavel": "Gabriel Buriti",
+ "obs": "Pneus twi",
+ "fotosId": {
+  "placa": "fotos/2026-12/TJO2E26_LA-261211-MEDT_placa.webp",
+  "hodometro": "fotos/2026-12/TJO2E26_LA-261211-MEDT_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Interna",
+ "oficina": {
+  "nome": "CASA DO CHAVEIRO",
+  "categoria": "Pneus"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-5.webp"
+  },
+  {
+   "pos": "Foto extra 2",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-6.webp"
+  },
+  {
+   "pos": "Foto extra 3",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-7.webp"
+  },
+  {
+   "pos": "Foto extra 4",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-8.webp"
+  },
+  {
+   "pos": "Foto extra 5",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-9.webp"
+  },
+  {
+   "pos": "Foto extra 6",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-10.webp"
+  },
+  {
+   "pos": "Foto extra 7",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-11.webp"
+  },
+  {
+   "pos": "Foto extra 8",
+   "foto": "fotos/2026-12/TJO2E26_LA-261211-MEDT_o-12.webp"
+  }
+ ]
+}
