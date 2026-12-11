@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-0VX4",
+ "dataHora": "2026-12-11T16:49:17.635Z",
+ "placa": "SUJ2D34",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "",
+ "responsavel": "Clodoaldo Oliveira",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/SUJ2D34_LA-261211-0VX4_placa.webp",
+  "hodometro": "fotos/2026-12/SUJ2D34_LA-261211-0VX4_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Pneu dianteiro direito",
+   "categoria": "Pneus",
+   "fornecedor": "Pneus",
+   "tipo": "Desgaste / careca",
+   "severidade": "Grave",
+   "motivo": "Risco à segurança, Desgaste natural",
+   "descricao": "Pneu marcação TWI",
+   "fotos": [
+    "fotos/2026-12/SUJ2D34_LA-261211-0VX4_1-1.webp"
+   ],
+   "id": "LA-261211-0VX4-1",
+   "status": "Pendente"
+  }
+ ]
+}
