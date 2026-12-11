@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-SECC",
+ "dataHora": "2026-12-11T17:12:55.867Z",
+ "placa": "UBC1E54",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "22590",
+ "responsavel": "Ana Carolina Santos",
+ "obs": "Sem placa traseira",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBC1E54_LA-261211-SECC_placa.jpg",
+  "hodometro": "fotos/2026-12/UBC1E54_LA-261211-SECC_hodometro.jpg"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "RELÍQUIAS PLACAS",
+  "categoria": "Outros"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UBC1E54_LA-261211-SECC_o-1.jpg"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UBC1E54_LA-261211-SECC_o-2.jpg"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UBC1E54_LA-261211-SECC_o-3.jpg"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UBC1E54_LA-261211-SECC_o-4.jpg"
+  }
+ ]
+}
