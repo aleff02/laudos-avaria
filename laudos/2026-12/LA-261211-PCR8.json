@@ -1,0 +1,44 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-PCR8",
+ "dataHora": "2026-12-11T17:18:08.069Z",
+ "placa": "UAG1A25",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "6382",
+ "responsavel": "Ana Carolina Santos",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UAG1A25_LA-261211-PCR8_placa.jpg",
+  "hodometro": "fotos/2026-12/UAG1A25_LA-261211-PCR8_hodometro.jpg"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "FURTO DE ESTEPE, CHAVE DE RODA E MACACO",
+  "categoria": "Outros"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UAG1A25_LA-261211-PCR8_o-1.jpg"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UAG1A25_LA-261211-PCR8_o-2.jpg"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UAG1A25_LA-261211-PCR8_o-3.jpg"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UAG1A25_LA-261211-PCR8_o-4.jpg"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/UAG1A25_LA-261211-PCR8_o-5.jpg"
+  }
+ ]
+}
