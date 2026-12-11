@@ -1,0 +1,44 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-I6FV",
+ "dataHora": "2026-12-11T12:41:45.400Z",
+ "placa": "TZQ1B96",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "022789",
+ "responsavel": "Ana Carolina Santos",
+ "obs": "Pneu esquerdo traseiro furado.\nPorta malas com detalhe de funilaria",
+ "fotosId": {
+  "placa": "fotos/2026-12/TZQ1B96_LA-261211-I6FV_placa.jpg",
+  "hodometro": "fotos/2026-12/TZQ1B96_LA-261211-I6FV_hodometro.jpg"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "CASA DO CHAVEIRO",
+  "categoria": "Pneus"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TZQ1B96_LA-261211-I6FV_o-1.jpg"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TZQ1B96_LA-261211-I6FV_o-2.jpg"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TZQ1B96_LA-261211-I6FV_o-3.jpg"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TZQ1B96_LA-261211-I6FV_o-4.jpg"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/TZQ1B96_LA-261211-I6FV_o-5.jpg"
+  }
+ ]
+}
