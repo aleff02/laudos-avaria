@@ -1,0 +1,48 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-0JC3",
+ "dataHora": "2026-12-11T17:09:08.623Z",
+ "placa": "UAU5C39",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "69195",
+ "responsavel": "Ana Carolina Santos",
+ "obs": "Pneus twi",
+ "fotosId": {
+  "placa": "fotos/2026-12/UAU5C39_LA-261211-0JC3_placa.jpg",
+  "hodometro": "fotos/2026-12/UAU5C39_LA-261211-0JC3_hodometro.jpg"
+ },
+ "tipo": "oficina",
+ "origem": "Interna",
+ "oficina": {
+  "nome": "PNEUS DA FRENTE, twi",
+  "categoria": "Pneus"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UAU5C39_LA-261211-0JC3_o-1.jpg"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UAU5C39_LA-261211-0JC3_o-2.jpg"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UAU5C39_LA-261211-0JC3_o-3.jpg"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UAU5C39_LA-261211-0JC3_o-4.jpg"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/UAU5C39_LA-261211-0JC3_o-5.jpg"
+  },
+  {
+   "pos": "Foto extra 2",
+   "foto": "fotos/2026-12/UAU5C39_LA-261211-0JC3_o-6.jpg"
+  }
+ ]
+}
