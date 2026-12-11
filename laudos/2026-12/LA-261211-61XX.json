@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-61XX",
+ "dataHora": "2026-12-11T20:50:14.030Z",
+ "placa": "TBI8B26",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Thiago",
+ "obs": "REVOLUTION",
+ "fotosId": {
+  "placa": "fotos/2026-12/TBI8B26_LA-261211-61XX_placa.webp",
+  "hodometro": "fotos/2026-12/TBI8B26_LA-261211-61XX_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Interna",
+ "oficina": {
+  "nome": "COLISÃO FRONTAL",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TBI8B26_LA-261211-61XX_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TBI8B26_LA-261211-61XX_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TBI8B26_LA-261211-61XX_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TBI8B26_LA-261211-61XX_o-4.webp"
+  }
+ ]
+}
