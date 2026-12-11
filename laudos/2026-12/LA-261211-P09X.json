@@ -1,0 +1,35 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-P09X",
+ "dataHora": "2026-12-11T18:36:27.337Z",
+ "placa": "SYY9H69",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "50661",
+ "responsavel": "Joao silva",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/SYY9H69_LA-261211-P09X_placa.jpg",
+  "hodometro": "fotos/2026-12/SYY9H69_LA-261211-P09X_hodometro.jpg"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Estepe",
+   "categoria": "Pneus",
+   "fornecedor": "Pneus",
+   "tipo": "Furado",
+   "severidade": "Moderada",
+   "motivo": "Impede a locação, Reprovado no checklist, Desgaste natural, Exigência legal",
+   "descricao": "Pneu traseiro lado direito murchando . Estepe furado",
+   "fotos": [
+    "fotos/2026-12/SYY9H69_LA-261211-P09X_1-1.jpg",
+    "fotos/2026-12/SYY9H69_LA-261211-P09X_1-2.jpg",
+    "fotos/2026-12/SYY9H69_LA-261211-P09X_1-3.jpg",
+    "fotos/2026-12/SYY9H69_LA-261211-P09X_1-4.jpg"
+   ],
+   "id": "LA-261211-P09X-1",
+   "status": "Pendente"
+  }
+ ]
+}
