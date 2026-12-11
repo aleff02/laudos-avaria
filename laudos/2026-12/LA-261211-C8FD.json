@@ -1,0 +1,35 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-C8FD",
+ "dataHora": "2026-12-11T19:28:54.081Z",
+ "placa": "DRM8H42",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Felipe Leão",
+ "obs": "Direcionado Pilkington parabrisa",
+ "fotosId": {
+  "placa": "fotos/2026-12/DRM8H42_LA-261211-C8FD_placa.webp",
+  "hodometro": "fotos/2026-12/DRM8H42_LA-261211-C8FD_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Para-brisa",
+   "categoria": "Vidros",
+   "fornecedor": "Vidros",
+   "tipo": "Trinca",
+   "severidade": "Grave",
+   "motivo": "Risco à segurança, Impede a locação, Avaria de cliente (cobrança)",
+   "descricao": "Parabrisa trincado",
+   "fotos": [
+    "fotos/2026-12/DRM8H42_LA-261211-C8FD_1-1.webp",
+    "fotos/2026-12/DRM8H42_LA-261211-C8FD_1-2.webp",
+    "fotos/2026-12/DRM8H42_LA-261211-C8FD_1-3.webp",
+    "fotos/2026-12/DRM8H42_LA-261211-C8FD_1-4.webp"
+   ],
+   "id": "LA-261211-C8FD-1",
+   "status": "Pendente"
+  }
+ ]
+}
