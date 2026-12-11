@@ -1,0 +1,44 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-QNGN",
+ "dataHora": "2026-12-11T12:38:14.850Z",
+ "placa": "SVW6A53",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Valter",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/SVW6A53_LA-261211-QNGN_placa.webp",
+  "hodometro": "fotos/2026-12/SVW6A53_LA-261211-QNGN_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "FÊNIX MACEDO",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/SVW6A53_LA-261211-QNGN_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/SVW6A53_LA-261211-QNGN_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/SVW6A53_LA-261211-QNGN_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/SVW6A53_LA-261211-QNGN_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/SVW6A53_LA-261211-QNGN_o-5.webp"
+  }
+ ]
+}
