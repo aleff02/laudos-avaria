@@ -1,0 +1,33 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-MXBZ",
+ "dataHora": "2026-12-11T17:06:34.196Z",
+ "placa": "TDA0I18",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "",
+ "responsavel": "Clodoaldo Oliveira",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TDA0I18_LA-261211-MXBZ_placa.webp",
+  "hodometro": "fotos/2026-12/TDA0I18_LA-261211-MXBZ_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Pneu dianteiro direito",
+   "categoria": "Pneus",
+   "fornecedor": "Pneus",
+   "tipo": "Furado",
+   "severidade": "Moderada",
+   "motivo": "Risco à segurança",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/TDA0I18_LA-261211-MXBZ_1-1.webp",
+    "fotos/2026-12/TDA0I18_LA-261211-MXBZ_1-2.webp"
+   ],
+   "id": "LA-261211-MXBZ-1",
+   "status": "Pendente"
+  }
+ ]
+}
