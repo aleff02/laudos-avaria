@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-NR4S",
+ "dataHora": "2026-12-11T16:45:29.760Z",
+ "placa": "UCA4D78",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Michael",
+ "obs": "Porta amassada lado direito",
+ "fotosId": {
+  "placa": "fotos/2026-12/UCA4D78_LA-261211-NR4S_placa.webp",
+  "hodometro": "fotos/2026-12/UCA4D78_LA-261211-NR4S_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Estética / imagem",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/UCA4D78_LA-261211-NR4S_1-1.webp"
+   ],
+   "id": "LA-261211-NR4S-1",
+   "status": "Pendente"
+  }
+ ]
+}
