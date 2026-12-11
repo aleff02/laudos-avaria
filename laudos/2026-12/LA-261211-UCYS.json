@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-UCYS",
+ "dataHora": "2026-12-11T16:51:43.823Z",
+ "placa": "UDU3J87",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "52713",
+ "responsavel": "Gabriel Buriti",
+ "obs": "Pneu esquerdo Traseiro avariado, estourado",
+ "fotosId": {
+  "placa": "fotos/2026-12/UDU3J87_LA-261211-UCYS_placa.webp",
+  "hodometro": "fotos/2026-12/UDU3J87_LA-261211-UCYS_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "PNEU TRASEIRO ESQUERDO AVARIADO, ESTOURADO",
+  "categoria": "Pneus"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UDU3J87_LA-261211-UCYS_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UDU3J87_LA-261211-UCYS_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UDU3J87_LA-261211-UCYS_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UDU3J87_LA-261211-UCYS_o-4.webp"
+  }
+ ]
+}
