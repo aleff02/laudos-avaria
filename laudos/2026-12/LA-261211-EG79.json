@@ -1,0 +1,46 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-EG79",
+ "dataHora": "2026-12-11T16:26:52.531Z",
+ "placa": "URN2I64",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "12610",
+ "responsavel": "Guilherme Nogueira",
+ "obs": "Prego pneu dianteiro direito",
+ "fotosId": {
+  "placa": "fotos/2026-12/URN2I64_LA-261211-EG79_placa.jpg",
+  "hodometro": "fotos/2026-12/URN2I64_LA-261211-EG79_hodometro.jpg"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Pneu dianteiro direito",
+   "categoria": "Pneus",
+   "fornecedor": "Pneus",
+   "tipo": "Furado",
+   "severidade": "Leve",
+   "motivo": "Reprovado no checklist",
+   "descricao": "Prego pneu dianteiro direito",
+   "fotos": [
+    "fotos/2026-12/URN2I64_LA-261211-EG79_1-1.jpg"
+   ],
+   "id": "LA-261211-EG79-1",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Leve",
+   "motivo": "Reprovado no checklist",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/URN2I64_LA-261211-EG79_2-1.jpg"
+   ],
+   "id": "LA-261211-EG79-2",
+   "status": "Pendente"
+  }
+ ]
+}
