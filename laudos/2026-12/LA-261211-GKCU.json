@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-GKCU",
+ "dataHora": "2026-12-11T12:47:55.835Z",
+ "placa": "TJF7I73",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "57073",
+ "responsavel": "Ana Carolina Santos",
+ "obs": "Farol direito queimado, detalhe de funilaria na pára-choque traseiro",
+ "fotosId": {
+  "placa": "fotos/2026-12/TJF7I73_LA-261211-GKCU_placa.jpg",
+  "hodometro": "fotos/2026-12/TJF7I73_LA-261211-GKCU_hodometro.jpg"
+ },
+ "tipo": "oficina",
+ "origem": "Interna",
+ "oficina": {
+  "nome": "CASA DO CHAVEIRO",
+  "categoria": "Elétrica"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TJF7I73_LA-261211-GKCU_o-1.jpg"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TJF7I73_LA-261211-GKCU_o-2.jpg"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TJF7I73_LA-261211-GKCU_o-3.jpg"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TJF7I73_LA-261211-GKCU_o-4.jpg"
+  }
+ ]
+}
