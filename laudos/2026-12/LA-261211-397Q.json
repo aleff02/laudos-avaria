@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261211-397Q",
+ "dataHora": "2026-12-11T12:34:29.318Z",
+ "placa": "STI9J04",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "82880",
+ "responsavel": "Ana Carolina Santos",
+ "obs": "Amassado na porta esquerda e amassado na caixa de ar.",
+ "fotosId": {
+  "placa": "fotos/2026-12/STI9J04_LA-261211-397Q_placa.jpg",
+  "hodometro": "fotos/2026-12/STI9J04_LA-261211-397Q_hodometro.jpg"
+ },
+ "tipo": "oficina",
+ "origem": "Interna",
+ "oficina": {
+  "nome": "CASA DO CHAVEIRO",
+  "categoria": "Elétrica"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/STI9J04_LA-261211-397Q_o-1.jpg"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/STI9J04_LA-261211-397Q_o-2.jpg"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/STI9J04_LA-261211-397Q_o-3.jpg"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/STI9J04_LA-261211-397Q_o-4.jpg"
+  }
+ ]
+}
