@@ -1,0 +1,33 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261212-QVDA",
+ "dataHora": "2026-12-12T13:05:43.627Z",
+ "placa": "UBT4I07",
+ "loja": "Jundiaí",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "22185",
+ "responsavel": "Gabriel Buriti",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBT4I07_LA-261212-QVDA_placa.webp",
+  "hodometro": "fotos/2026-12/UBT4I07_LA-261212-QVDA_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Porta traseira esquerda",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Quebrado / trincado",
+   "severidade": "Leve",
+   "motivo": "Impede a locação",
+   "descricao": "Cabo da fechadura quebrado",
+   "fotos": [
+    "fotos/2026-12/UBT4I07_LA-261212-QVDA_1-1.webp",
+    "fotos/2026-12/UBT4I07_LA-261212-QVDA_1-2.webp"
+   ],
+   "id": "LA-261212-QVDA-1",
+   "status": "Pendente"
+  }
+ ]
+}
