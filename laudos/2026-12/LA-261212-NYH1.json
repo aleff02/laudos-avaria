@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261212-NYH1",
+ "dataHora": "2026-12-12T13:11:52.631Z",
+ "placa": "UBQ6I80",
+ "loja": "Jundiaí",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "23506",
+ "responsavel": "Cleiton Barleta",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBQ6I80_LA-261212-NYH1_placa.webp",
+  "hodometro": "fotos/2026-12/UBQ6I80_LA-261212-NYH1_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Elétrica",
+   "categoria": "Elétrica",
+   "fornecedor": "Elétrica",
+   "tipo": "Luz de alerta no painel",
+   "severidade": "Moderada",
+   "motivo": "Risco à segurança, Impede a locação",
+   "descricao": "Veículo com pane na direção direção está dura",
+   "fotos": [
+    "fotos/2026-12/UBQ6I80_LA-261212-NYH1_1-1.webp"
+   ],
+   "id": "LA-261212-NYH1-1",
+   "status": "Pendente"
+  }
+ ]
+}
