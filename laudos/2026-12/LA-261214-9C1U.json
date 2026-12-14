@@ -1,0 +1,35 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261214-9C1U",
+ "dataHora": "2026-12-14T16:37:04.689Z",
+ "placa": "UBC2A90",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "26887",
+ "responsavel": "Michael",
+ "obs": "Fornecedo Macedo \nPara-choque dianteiro, farol solto , capô desalinhado e teto amassado",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBC2A90_LA-261214-9C1U_placa.webp",
+  "hodometro": "fotos/2026-12/UBC2A90_LA-261214-9C1U_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Estética / imagem",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/UBC2A90_LA-261214-9C1U_1-1.webp",
+    "fotos/2026-12/UBC2A90_LA-261214-9C1U_1-2.webp",
+    "fotos/2026-12/UBC2A90_LA-261214-9C1U_1-3.webp",
+    "fotos/2026-12/UBC2A90_LA-261214-9C1U_1-4.webp"
+   ],
+   "id": "LA-261214-9C1U-1",
+   "status": "Pendente"
+  }
+ ]
+}
