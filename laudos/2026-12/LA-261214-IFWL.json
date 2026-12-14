@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261214-IFWL",
+ "dataHora": "2026-12-14T16:33:34.088Z",
+ "placa": "UCF3D57",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Michael",
+ "obs": "Colisão traseira",
+ "fotosId": {
+  "placa": "fotos/2026-12/UCF3D57_LA-261214-IFWL_placa.webp",
+  "hodometro": "fotos/2026-12/UCF3D57_LA-261214-IFWL_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Estética / imagem",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/UCF3D57_LA-261214-IFWL_1-1.webp"
+   ],
+   "id": "LA-261214-IFWL-1",
+   "status": "Pendente"
+  }
+ ]
+}
