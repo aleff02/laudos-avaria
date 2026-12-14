@@ -1,0 +1,30 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261214-VOE7",
+ "dataHora": "2026-12-14T14:56:09.543Z",
+ "placa": "UAW7I18",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "38052",
+ "responsavel": "Michael",
+ "obs": "Fornecedor Menezes",
+ "fotosId": {
+  "placa": "fotos/2026-12/UAW7I18_LA-261214-VOE7_placa.webp",
+  "hodometro": "fotos/2026-12/UAW7I18_LA-261214-VOE7_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Desgaste natural",
+   "descricao": "Ar condicionado",
+   "fotos": [],
+   "id": "LA-261214-VOE7-1",
+   "status": "Pendente"
+  }
+ ]
+}
