@@ -1,0 +1,29 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261201-JFKD",
+ "dataHora": "2026-12-01T14:00:13.058Z",
+ "placa": "TKR8F05",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "12308",
+ "responsavel": "Felipe Leão",
+ "obs": "Oficina interna vila Leopoldina \nWilcar motorista Marcelo",
+ "avarias": [
+  {
+   "peca": "Teto",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Quebrado / trincado",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "Cortina de teto solto",
+   "fotos": [
+    "fotos/2026-12/TKR8F05_LA-261201-JFKD_1-1.webp",
+    "fotos/2026-12/TKR8F05_LA-261201-JFKD_1-2.webp",
+    "fotos/2026-12/TKR8F05_LA-261201-JFKD_1-3.webp"
+   ],
+   "id": "LA-261201-JFKD-1",
+   "status": "Pendente"
+  }
+ ]
+}
