@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261214-HTET",
+ "dataHora": "2026-12-14T20:44:33.951Z",
+ "placa": "SVK3D04",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "",
+ "responsavel": "Clodoaldo Oliveira",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/SVK3D04_LA-261214-HTET_placa.webp",
+  "hodometro": "fotos/2026-12/SVK3D04_LA-261214-HTET_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Mecânica",
+   "categoria": "Mecânica",
+   "fornecedor": "Mecânica",
+   "tipo": "Superaquecimento",
+   "severidade": "Moderada",
+   "motivo": "Risco à segurança",
+   "descricao": "Baixando água do radiador",
+   "fotos": [
+    "fotos/2026-12/SVK3D04_LA-261214-HTET_1-1.webp"
+   ],
+   "id": "LA-261214-HTET-1",
+   "status": "Pendente"
+  }
+ ]
+}
