@@ -1,0 +1,48 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261214-B9G2",
+ "dataHora": "2026-12-14T14:02:25.362Z",
+ "placa": "VDC8A28",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "18",
+ "responsavel": "Michael",
+ "obs": "Portas lado direito raladas",
+ "fotosId": {
+  "placa": "fotos/2026-12/VDC8A28_LA-261214-B9G2_placa.webp",
+  "hodometro": "fotos/2026-12/VDC8A28_LA-261214-B9G2_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Estética / imagem",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/VDC8A28_LA-261214-B9G2_1-1.webp",
+    "fotos/2026-12/VDC8A28_LA-261214-B9G2_1-2.webp",
+    "fotos/2026-12/VDC8A28_LA-261214-B9G2_1-3.webp"
+   ],
+   "id": "LA-261214-B9G2-1",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Estética / imagem",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/VDC8A28_LA-261214-B9G2_2-1.webp"
+   ],
+   "id": "LA-261214-B9G2-2",
+   "status": "Pendente"
+  }
+ ]
+}
