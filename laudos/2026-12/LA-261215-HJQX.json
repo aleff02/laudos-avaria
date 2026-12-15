@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261215-HJQX",
+ "dataHora": "2026-12-15T23:11:23.817Z",
+ "placa": "UBA1D08",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "",
+ "responsavel": "Clodoaldo Oliveira",
+ "obs": "Revisao",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBA1D08_LA-261215-HJQX_placa.webp",
+  "hodometro": "fotos/2026-12/UBA1D08_LA-261215-HJQX_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Leve",
+   "motivo": "Desgaste natural",
+   "descricao": "Revisao",
+   "fotos": [
+    "fotos/2026-12/UBA1D08_LA-261215-HJQX_1-1.webp"
+   ],
+   "id": "LA-261215-HJQX-1",
+   "status": "Pendente"
+  }
+ ]
+}
