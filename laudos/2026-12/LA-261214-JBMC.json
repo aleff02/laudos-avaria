@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261214-JBMC",
+ "dataHora": "2026-12-15T00:21:41.357Z",
+ "placa": "TIZ2H95",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "",
+ "responsavel": "Clodoaldo Oliveira",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TIZ2H95_LA-261214-JBMC_placa.webp",
+  "hodometro": "fotos/2026-12/TIZ2H95_LA-261214-JBMC_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Risco à segurança",
+   "descricao": "Limpador de parabrisa não funciona",
+   "fotos": [
+    "fotos/2026-12/TIZ2H95_LA-261214-JBMC_1-1.webp"
+   ],
+   "id": "LA-261214-JBMC-1",
+   "status": "Pendente"
+  }
+ ]
+}
