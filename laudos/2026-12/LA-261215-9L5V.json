@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261215-9L5V",
+ "dataHora": "2026-12-15T23:34:34.897Z",
+ "placa": "UAZ1E56",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "",
+ "responsavel": "Clodoaldo Oliveira",
+ "obs": "Luz de injeção acessa e motor falhando",
+ "fotosId": {
+  "placa": "fotos/2026-12/UAZ1E56_LA-261215-9L5V_placa.webp",
+  "hodometro": "fotos/2026-12/UAZ1E56_LA-261215-9L5V_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Mecânica",
+   "categoria": "Mecânica",
+   "fornecedor": "Mecânica",
+   "tipo": "Luz de motor no painel",
+   "severidade": "Moderada",
+   "motivo": "Impede a locação",
+   "descricao": "Luz de injeção acessa e motor falhando",
+   "fotos": [
+    "fotos/2026-12/UAZ1E56_LA-261215-9L5V_1-1.webp"
+   ],
+   "id": "LA-261215-9L5V-1",
+   "status": "Pendente"
+  }
+ ]
+}
