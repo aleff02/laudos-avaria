@@ -1,0 +1,33 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261215-JBRB",
+ "dataHora": "2026-12-15T17:11:42.860Z",
+ "placa": "TKB4A54",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "",
+ "responsavel": "Clodoaldo Oliveira",
+ "obs": "Parabrisa trincado",
+ "fotosId": {
+  "placa": "fotos/2026-12/TKB4A54_LA-261215-JBRB_placa.webp",
+  "hodometro": "fotos/2026-12/TKB4A54_LA-261215-JBRB_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Para-brisa",
+   "categoria": "Vidros",
+   "fornecedor": "Vidros",
+   "tipo": "Pedrada / estrela",
+   "severidade": "Moderada",
+   "motivo": "Impede a locação, Avaria de cliente (cobrança)",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/TKB4A54_LA-261215-JBRB_1-1.webp",
+    "fotos/2026-12/TKB4A54_LA-261215-JBRB_1-2.webp"
+   ],
+   "id": "LA-261215-JBRB-1",
+   "status": "Pendente"
+  }
+ ]
+}
