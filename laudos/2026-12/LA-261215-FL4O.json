@@ -1,0 +1,74 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261215-FL4O",
+ "dataHora": "2026-12-15T19:39:57.721Z",
+ "placa": "UBX5D30",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Felipe Leão",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBX5D30_LA-261215-FL4O_placa.webp",
+  "hodometro": "fotos/2026-12/UBX5D30_LA-261215-FL4O_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Para-lama dianteiro direito",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Amassado",
+   "severidade": "Grave",
+   "motivo": "Impede a locação, Avaria de cliente (cobrança)",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/UBX5D30_LA-261215-FL4O_1-1.webp"
+   ],
+   "id": "LA-261215-FL4O-1",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Pneu dianteiro direito",
+   "categoria": "Pneus",
+   "fornecedor": "Pneus",
+   "tipo": "Desgaste / careca",
+   "severidade": "Grave",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/UBX5D30_LA-261215-FL4O_2-1.webp"
+   ],
+   "id": "LA-261215-FL4O-2",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Porta dianteira direita",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Amassado",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/UBX5D30_LA-261215-FL4O_3-1.webp"
+   ],
+   "id": "LA-261215-FL4O-3",
+   "status": "Pendente"
+  },
+  {
+   "peca": "Porta traseira direita",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Riscado",
+   "severidade": "Moderada",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "",
+   "fotos": [
+    "fotos/2026-12/UBX5D30_LA-261215-FL4O_4-1.webp"
+   ],
+   "id": "LA-261215-FL4O-4",
+   "status": "Pendente"
+  }
+ ]
+}
