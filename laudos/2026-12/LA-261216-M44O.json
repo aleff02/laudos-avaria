@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261216-M44O",
+ "dataHora": "2026-12-16T14:56:22.918Z",
+ "placa": "UBE5D56",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "40672",
+ "responsavel": "Michael",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBE5D56_LA-261216-M44O_placa.webp",
+  "hodometro": "fotos/2026-12/UBE5D56_LA-261216-M44O_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Estética / imagem",
+   "descricao": "Paralama dianteiro direito e para-choque danificados",
+   "fotos": [
+    "fotos/2026-12/UBE5D56_LA-261216-M44O_1-1.webp"
+   ],
+   "id": "LA-261216-M44O-1",
+   "status": "Pendente"
+  }
+ ]
+}
