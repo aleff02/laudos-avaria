@@ -1,0 +1,282 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261216-A1UT",
+ "dataHora": "2026-12-16T21:33:13.192Z",
+ "placa": "ABD1234",
+ "loja": "Uberlândia Aeroporto",
+ "regional": "INTERIOR 1",
+ "km": "11111",
+ "responsavel": "Euller",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/ABD1234_LA-261216-A1UT_placa.webp",
+  "hodometro": "fotos/2026-12/ABD1234_LA-261216-A1UT_hodometro.webp"
+ },
+ "tipo": "van",
+ "avarias": [],
+ "van": {
+  "vistoria": "Entrada",
+  "modelo": "Sprinter",
+  "ano": "1997",
+  "itens": [
+   {
+    "secao": "Condições externas",
+    "itens": [
+     {
+      "item": "Lataria e pintura",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Para-choques dianteiro e traseiro",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Portas laterais e traseiras",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Capô e teto",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Retrovisores",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Para-brisa",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Vidros laterais e traseiros",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Faróis e lanternas",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Setas e luzes de freio",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Pneus dianteiros",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Pneus traseiros",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Estepe",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Rodas e calotas",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Placas de identificação",
+      "r": "ok",
+      "o": ""
+     }
+    ]
+   },
+   {
+    "secao": "Condições internas",
+    "itens": [
+     {
+      "item": "Bancos e revestimentos",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "Cintos de segurança",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "Painel e indicadores",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "Volante e buzina",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "Ar-condicionado",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "Sistema de ventilação",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "TV / sistema de entretenimento",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "Luzes internas",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "Tapetes e assoalho",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "Porta-luvas",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "Travas e maçanetas",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "Limpeza interna",
+      "r": "na",
+      "o": ""
+     },
+     {
+      "item": "Extintor, quando exigido",
+      "r": "na",
+      "o": ""
+     }
+    ]
+   },
+   {
+    "secao": "Condições mecânicas e funcionais",
+    "itens": [
+     {
+      "item": "Motor e funcionamento",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Nível de óleo",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Sistema de arrefecimento",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Freios",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Embreagem",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Direção",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Suspensão",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Bateria",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Sistema elétrico",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Limpadores de para-brisa",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Freio de estacionamento",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Vazamentos aparentes",
+      "r": "ok",
+      "o": ""
+     }
+    ]
+   },
+   {
+    "secao": "Documentação e segurança",
+    "itens": [
+     {
+      "item": "CRLV/documentação do veículo",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Manual do proprietário",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Chave principal e reserva",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Triângulo de sinalização",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Macaco e chave de roda",
+      "r": "ok",
+      "o": ""
+     },
+     {
+      "item": "Equipamentos obrigatórios conforme legislação",
+      "r": "ok",
+      "o": ""
+     }
+    ]
+   }
+  ],
+  "texto": "",
+  "resultado": "Aprovado – veículo em condições de uso",
+  "video": {
+   "mime": "video/mp4",
+   "seg": 5,
+   "partes": [
+    "fotos/2026-12/ABD1234_LA-261216-A1UT_van-video.mp4.p01",
+    "fotos/2026-12/ABD1234_LA-261216-A1UT_van-video.mp4.p02",
+    "fotos/2026-12/ABD1234_LA-261216-A1UT_van-video.mp4.p03",
+    "fotos/2026-12/ABD1234_LA-261216-A1UT_van-video.mp4.p04",
+    "fotos/2026-12/ABD1234_LA-261216-A1UT_van-video.mp4.p05"
+   ]
+  }
+ }
+}
