@@ -1,0 +1,85 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261217-WG5F",
+ "dataHora": "2026-12-17T15:39:29.950Z",
+ "placa": "TJM9H27",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "13325",
+ "responsavel": "Michael",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TJM9H27_LA-261217-WG5F_placa.webp",
+  "hodometro": "fotos/2026-12/TJM9H27_LA-261217-WG5F_hodometro.webp"
+ },
+ "tipo": "desmob",
+ "avarias": [],
+ "des": {
+  "sentido": "Recebimento",
+  "saida": "2026-12-17",
+  "chegada": "",
+  "origem": "SP - Congonhas - Estacionamento do Aeroporto",
+  "destino": "Hsa comércio de serviços",
+  "modelo": "Nivus",
+  "cor": "Preta",
+  "ano": "",
+  "combustivel": "Cheio",
+  "danos": {
+   "pct": "R"
+  },
+  "pneus": {
+   "dd": "bom",
+   "de": "bom",
+   "es": "bom",
+   "td": "bom",
+   "te": "bom"
+  },
+  "acessorios": {
+   "Chave contato": "S",
+   "Chave reserva": "N",
+   "Tampão porta-malas": "S",
+   "Para-brisa diant.": "S",
+   "Bateria": "S",
+   "Limpador diant.": "S",
+   "Limpador tras.": "S",
+   "Bancos": "S",
+   "Rádio": "S",
+   "Alto falantes": "S",
+   "Ar-condicionado": "S",
+   "Multimídia/GPS": "S",
+   "Painel": "S",
+   "Documento": "S",
+   "Retrovisores": "S",
+   "Frisos laterais": "S",
+   "Manual veículo": "N",
+   "Antena externa": "S",
+   "Rodas": "S",
+   "Calotas": "N",
+   "Chave de roda": "S",
+   "Macaco": "S",
+   "Triângulo": "S",
+   "Extintor": "N",
+   "Farol de milha": "N",
+   "Tapetes": "S"
+  },
+  "obs": "",
+  "fotos": [
+   "fotos/2026-12/TJM9H27_LA-261217-WG5F_des-1.webp",
+   "fotos/2026-12/TJM9H27_LA-261217-WG5F_des-2.webp",
+   "fotos/2026-12/TJM9H27_LA-261217-WG5F_des-3.webp",
+   "fotos/2026-12/TJM9H27_LA-261217-WG5F_des-4.webp"
+  ],
+  "transportador": {
+   "nome": "Everson Charles",
+   "rg": "400456047",
+   "assinatura": "fotos/2026-12/TJM9H27_LA-261217-WG5F_ass-transp.png",
+   "cnh": "fotos/2026-12/TJM9H27_LA-261217-WG5F_cnh.webp"
+  },
+  "responsavel": {
+   "org": "RAC",
+   "nome": "Michael",
+   "rg": "30108434",
+   "assinatura": "fotos/2026-12/TJM9H27_LA-261217-WG5F_ass-resp.png"
+  }
+ }
+}
