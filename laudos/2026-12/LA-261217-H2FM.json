@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261217-H2FM",
+ "dataHora": "2026-12-17T15:42:14.357Z",
+ "placa": "UBU7A99",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Clayton Rangel",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBU7A99_LA-261217-H2FM_placa.webp",
+  "hodometro": "fotos/2026-12/UBU7A99_LA-261217-H2FM_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "REVOLUTION",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UBU7A99_LA-261217-H2FM_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UBU7A99_LA-261217-H2FM_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UBU7A99_LA-261217-H2FM_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UBU7A99_LA-261217-H2FM_o-4.webp"
+  }
+ ]
+}
