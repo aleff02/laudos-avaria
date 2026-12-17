@@ -1,0 +1,42 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261217-U95W",
+ "dataHora": "2026-12-17T18:06:01.359Z",
+ "placa": "RTP0H64",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Clayton Rangel",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/RTP0H64_LA-261217-U95W_placa.webp",
+  "hodometro": "fotos/2026-12/RTP0H64_LA-261217-U95W_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Interna",
+ "oficina": {
+  "nome": "LBR",
+  "categoria": "Mecânica",
+  "justificativa": "Recusa da Victore",
+  "justificativaTexto": ""
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/RTP0H64_LA-261217-U95W_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/RTP0H64_LA-261217-U95W_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/RTP0H64_LA-261217-U95W_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/RTP0H64_LA-261217-U95W_o-4.webp"
+  }
+ ]
+}
