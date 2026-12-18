@@ -1,0 +1,83 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261218-0FBU",
+ "dataHora": "2026-12-18T18:23:34.591Z",
+ "placa": "TBT5G94",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "62197",
+ "responsavel": "Thiago",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TBT5G94_LA-261218-0FBU_placa.webp",
+  "hodometro": "fotos/2026-12/TBT5G94_LA-261218-0FBU_hodometro.webp"
+ },
+ "tipo": "desmob",
+ "avarias": [],
+ "des": {
+  "sentido": "Envio",
+  "saida": "2026-12-18",
+  "chegada": "",
+  "origem": "SP - Congonhas - Estacionamento do Aeroporto",
+  "destino": "Sn Miguel Estefano",
+  "modelo": "Duster",
+  "cor": "Cinza",
+  "ano": "2025",
+  "combustivel": "Cheio",
+  "danos": {},
+  "pneus": {
+   "dd": "bom",
+   "de": "bom",
+   "es": "bom",
+   "td": "bom",
+   "te": "bom"
+  },
+  "acessorios": {
+   "Chave contato": "S",
+   "Chave reserva": "N",
+   "Tampão porta-malas": "S",
+   "Tapetes": "S",
+   "Para-brisa diant.": "S",
+   "Bateria": "S",
+   "Limpador diant.": "S",
+   "Limpador tras.": "S",
+   "Bancos": "S",
+   "Rádio": "S",
+   "Alto falantes": "S",
+   "Ar-condicionado": "N",
+   "Multimídia/GPS": "S",
+   "Painel": "S",
+   "Documento": "S",
+   "Manual veículo": "S",
+   "Retrovisores": "S",
+   "Frisos laterais": "S",
+   "Farol de milha": "S",
+   "Antena externa": "S",
+   "Rodas": "S",
+   "Calotas": "S",
+   "Chave de roda": "S",
+   "Macaco": "S",
+   "Triângulo": "S",
+   "Extintor": "S"
+  },
+  "obs": "Ar não gela",
+  "fotos": [
+   "fotos/2026-12/TBT5G94_LA-261218-0FBU_des-1.webp",
+   "fotos/2026-12/TBT5G94_LA-261218-0FBU_des-2.webp",
+   "fotos/2026-12/TBT5G94_LA-261218-0FBU_des-3.webp",
+   "fotos/2026-12/TBT5G94_LA-261218-0FBU_des-4.webp"
+  ],
+  "transportador": {
+   "nome": "Gustavo",
+   "rg": "434661685",
+   "assinatura": "fotos/2026-12/TBT5G94_LA-261218-0FBU_ass-transp.png",
+   "cnh": "fotos/2026-12/TBT5G94_LA-261218-0FBU_cnh.webp"
+  },
+  "responsavel": {
+   "org": "RAC",
+   "nome": "Thiago",
+   "rg": "30166490",
+   "assinatura": "fotos/2026-12/TBT5G94_LA-261218-0FBU_ass-resp.png"
+  }
+ }
+}
