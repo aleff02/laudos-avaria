@@ -1,0 +1,42 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261218-QX62",
+ "dataHora": "2026-12-18T13:30:27.851Z",
+ "placa": "STH8C47",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "65596",
+ "responsavel": "Valter",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/STH8C47_LA-261218-QX62_placa.webp",
+  "hodometro": "fotos/2026-12/STH8C47_LA-261218-QX62_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "CENTRO AUTOMOTIVO MENEZES",
+  "categoria": "Mecânica",
+  "justificativa": "Outro motivo",
+  "justificativaTexto": "Luz de injeção/ luz de EPC acesa"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/STH8C47_LA-261218-QX62_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/STH8C47_LA-261218-QX62_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/STH8C47_LA-261218-QX62_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/STH8C47_LA-261218-QX62_o-4.webp"
+  }
+ ]
+}
