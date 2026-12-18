@@ -1,0 +1,86 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261218-U8LE",
+ "dataHora": "2026-12-18T16:42:12.004Z",
+ "placa": "TKI5F90",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "55555",
+ "responsavel": "Michael",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TKI5F90_LA-261218-U8LE_placa.webp",
+  "hodometro": "fotos/2026-12/TKI5F90_LA-261218-U8LE_hodometro.webp"
+ },
+ "tipo": "desmob",
+ "avarias": [],
+ "des": {
+  "sentido": "Envio",
+  "saida": "2026-12-18",
+  "chegada": "2026-12-18",
+  "origem": "SP - Congonhas - Estacionamento do Aeroporto",
+  "destino": "Semi novos Miguel Stefano",
+  "modelo": "Kwid",
+  "cor": "Prata",
+  "ano": "",
+  "combustivel": "Cheio",
+  "danos": {
+   "pcd": "R"
+  },
+  "pneus": {
+   "dd": "bom",
+   "de": "bom",
+   "es": "bom",
+   "td": "bom",
+   "te": "bom"
+  },
+  "acessorios": {
+   "Chave contato": "S",
+   "Chave reserva": "N",
+   "Tampão porta-malas": "S",
+   "Tapetes": "S",
+   "Para-brisa diant.": "S",
+   "Bateria": "S",
+   "Limpador diant.": "S",
+   "Limpador tras.": "S",
+   "Bancos": "S",
+   "Rádio": "S",
+   "Alto falantes": "S",
+   "Ar-condicionado": "S",
+   "Multimídia/GPS": "N",
+   "Painel": "S",
+   "Documento": "S",
+   "Retrovisores": "S",
+   "Frisos laterais": "N",
+   "Antena externa": "S",
+   "Farol de milha": "N",
+   "Rodas": "N",
+   "Calotas": "S",
+   "Chave de roda": "S",
+   "Macaco": "S",
+   "Triângulo": "S",
+   "Extintor": "N",
+   "Manual veículo": "S"
+  },
+  "obs": "Veículo desmobilizado \nSemi novos Miguel Stefano",
+  "fotos": [
+   "fotos/2026-12/TKI5F90_LA-261218-U8LE_des-1.webp",
+   "fotos/2026-12/TKI5F90_LA-261218-U8LE_des-2.webp",
+   "fotos/2026-12/TKI5F90_LA-261218-U8LE_des-3.webp",
+   "fotos/2026-12/TKI5F90_LA-261218-U8LE_des-4.webp",
+   "fotos/2026-12/TKI5F90_LA-261218-U8LE_des-5.webp"
+  ],
+  "transportador": {
+   "nome": "Gustavo Menezes Alves",
+   "rg": "434661685",
+   "assinatura": "fotos/2026-12/TKI5F90_LA-261218-U8LE_ass-transp.png",
+   "cnh": "fotos/2026-12/TKI5F90_LA-261218-U8LE_cnh.webp"
+  },
+  "responsavel": {
+   "org": "RAC",
+   "nome": "Michael",
+   "rg": "30108434",
+   "assinatura": "fotos/2026-12/TKI5F90_LA-261218-U8LE_ass-resp.png"
+  }
+ }
+}
