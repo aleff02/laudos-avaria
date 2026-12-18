@@ -1,0 +1,83 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261218-NDZE",
+ "dataHora": "2026-12-18T18:18:48.000Z",
+ "placa": "TKP1A71",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "72291",
+ "responsavel": "Thiago",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TKP1A71_LA-261218-NDZE_placa.webp",
+  "hodometro": "fotos/2026-12/TKP1A71_LA-261218-NDZE_hodometro.webp"
+ },
+ "tipo": "desmob",
+ "avarias": [],
+ "des": {
+  "sentido": "Envio",
+  "saida": "2026-12-18",
+  "chegada": "",
+  "origem": "SP - Congonhas - Estacionamento do Aeroporto",
+  "destino": "S n Miguel Estefano",
+  "modelo": "Kwid",
+  "cor": "Preto",
+  "ano": "2025",
+  "combustivel": "1/4",
+  "danos": {},
+  "pneus": {
+   "dd": "bom",
+   "de": "bom",
+   "es": "bom",
+   "td": "bom",
+   "te": "bom"
+  },
+  "acessorios": {
+   "Chave contato": "S",
+   "Chave reserva": "N",
+   "Tampão porta-malas": "S",
+   "Tapetes": "S",
+   "Para-brisa diant.": "S",
+   "Bateria": "S",
+   "Limpador diant.": "S",
+   "Limpador tras.": "S",
+   "Bancos": "S",
+   "Rádio": "S",
+   "Alto falantes": "S",
+   "Ar-condicionado": "S",
+   "Multimídia/GPS": "S",
+   "Painel": "S",
+   "Documento": "S",
+   "Manual veículo": "S",
+   "Retrovisores": "S",
+   "Frisos laterais": "S",
+   "Antena externa": "S",
+   "Rodas": "S",
+   "Farol de milha": "S",
+   "Calotas": "S",
+   "Chave de roda": "S",
+   "Macaco": "S",
+   "Extintor": "S",
+   "Triângulo": "S"
+  },
+  "obs": "",
+  "fotos": [
+   "fotos/2026-12/TKP1A71_LA-261218-NDZE_des-1.webp",
+   "fotos/2026-12/TKP1A71_LA-261218-NDZE_des-2.webp",
+   "fotos/2026-12/TKP1A71_LA-261218-NDZE_des-3.webp",
+   "fotos/2026-12/TKP1A71_LA-261218-NDZE_des-4.webp"
+  ],
+  "transportador": {
+   "nome": "Mayara",
+   "rg": "48743755",
+   "assinatura": "fotos/2026-12/TKP1A71_LA-261218-NDZE_ass-transp.png",
+   "cnh": "fotos/2026-12/TKP1A71_LA-261218-NDZE_cnh.webp"
+  },
+  "responsavel": {
+   "org": "RAC",
+   "nome": "Thiago",
+   "rg": "30166490",
+   "assinatura": "fotos/2026-12/TKP1A71_LA-261218-NDZE_ass-resp.png"
+  }
+ }
+}
