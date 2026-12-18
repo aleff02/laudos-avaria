@@ -1,0 +1,83 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261218-T4ZB",
+ "dataHora": "2026-12-18T16:50:18.689Z",
+ "placa": "STL1B41",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Thiago",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/STL1B41_LA-261218-T4ZB_placa.webp",
+  "hodometro": "fotos/2026-12/STL1B41_LA-261218-T4ZB_hodometro.webp"
+ },
+ "tipo": "desmob",
+ "avarias": [],
+ "des": {
+  "sentido": "Envio",
+  "saida": "2026-12-18",
+  "chegada": "",
+  "origem": "SP - Congonhas - Estacionamento do Aeroporto",
+  "destino": "Miguel Estefano s.n",
+  "modelo": "KWID",
+  "cor": "Prata",
+  "ano": "2025",
+  "combustivel": "3/4",
+  "danos": {},
+  "pneus": {
+   "dd": "bom",
+   "de": "bom",
+   "es": "bom",
+   "td": "bom",
+   "te": "bom"
+  },
+  "acessorios": {
+   "Chave contato": "S",
+   "Chave reserva": "S",
+   "Tampão porta-malas": "S",
+   "Tapetes": "S",
+   "Para-brisa diant.": "S",
+   "Bateria": "S",
+   "Limpador diant.": "S",
+   "Limpador tras.": "S",
+   "Bancos": "S",
+   "Rádio": "S",
+   "Alto falantes": "S",
+   "Ar-condicionado": "S",
+   "Multimídia/GPS": "S",
+   "Painel": "S",
+   "Documento": "S",
+   "Manual veículo": "S",
+   "Retrovisores": "S",
+   "Frisos laterais": "S",
+   "Antena externa": "S",
+   "Farol de milha": "S",
+   "Rodas": "S",
+   "Calotas": "S",
+   "Chave de roda": "S",
+   "Macaco": "S",
+   "Triângulo": "S",
+   "Extintor": "S"
+  },
+  "obs": "",
+  "fotos": [
+   "fotos/2026-12/STL1B41_LA-261218-T4ZB_des-1.webp",
+   "fotos/2026-12/STL1B41_LA-261218-T4ZB_des-2.webp",
+   "fotos/2026-12/STL1B41_LA-261218-T4ZB_des-3.webp",
+   "fotos/2026-12/STL1B41_LA-261218-T4ZB_des-4.webp"
+  ],
+  "transportador": {
+   "nome": "Mayara Cibele",
+   "rg": "48743755",
+   "assinatura": "fotos/2026-12/STL1B41_LA-261218-T4ZB_ass-transp.png",
+   "cnh": "fotos/2026-12/STL1B41_LA-261218-T4ZB_cnh.webp"
+  },
+  "responsavel": {
+   "org": "RAC",
+   "nome": "Thiago",
+   "rg": "",
+   "assinatura": "fotos/2026-12/STL1B41_LA-261218-T4ZB_ass-resp.png"
+  }
+ }
+}
