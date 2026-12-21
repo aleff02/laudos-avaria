@@ -1,0 +1,42 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261221-YS3V",
+ "dataHora": "2026-12-21T16:45:44.731Z",
+ "placa": "UAT3D42",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Clayton Rangel",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UAT3D42_LA-261221-YS3V_placa.webp",
+  "hodometro": "fotos/2026-12/UAT3D42_LA-261221-YS3V_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "DETALHES",
+  "categoria": "",
+  "justificativa": "Outro motivo",
+  "justificativaTexto": "Funilaria"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UAT3D42_LA-261221-YS3V_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UAT3D42_LA-261221-YS3V_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UAT3D42_LA-261221-YS3V_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UAT3D42_LA-261221-YS3V_o-4.webp"
+  }
+ ]
+}
