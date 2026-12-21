@@ -1,0 +1,48 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261221-M65J",
+ "dataHora": "2026-12-21T12:45:31.707Z",
+ "placa": "TJL3D01",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Valter",
+ "obs": "Teto amassado e portas arranhadas",
+ "fotosId": {
+  "placa": "fotos/2026-12/TJL3D01_LA-261221-M65J_placa.webp",
+  "hodometro": "fotos/2026-12/TJL3D01_LA-261221-M65J_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "JC PRIME",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TJL3D01_LA-261221-M65J_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TJL3D01_LA-261221-M65J_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TJL3D01_LA-261221-M65J_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TJL3D01_LA-261221-M65J_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/TJL3D01_LA-261221-M65J_o-5.webp"
+  },
+  {
+   "pos": "Foto extra 2",
+   "foto": "fotos/2026-12/TJL3D01_LA-261221-M65J_o-6.webp"
+  }
+ ]
+}
