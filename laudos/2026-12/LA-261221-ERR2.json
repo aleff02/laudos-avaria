@@ -1,0 +1,48 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261221-ERR2",
+ "dataHora": "2026-12-21T12:29:46.573Z",
+ "placa": "TJQ9A07",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "71328",
+ "responsavel": "Valter",
+ "obs": "Lanterna quebrada e para-choque traseiro danificado",
+ "fotosId": {
+  "placa": "fotos/2026-12/TJQ9A07_LA-261221-ERR2_placa.webp",
+  "hodometro": "fotos/2026-12/TJQ9A07_LA-261221-ERR2_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "REVOLUTION",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TJQ9A07_LA-261221-ERR2_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TJQ9A07_LA-261221-ERR2_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TJQ9A07_LA-261221-ERR2_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TJQ9A07_LA-261221-ERR2_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/TJQ9A07_LA-261221-ERR2_o-5.webp"
+  },
+  {
+   "pos": "Foto extra 2",
+   "foto": "fotos/2026-12/TJQ9A07_LA-261221-ERR2_o-6.webp"
+  }
+ ]
+}
