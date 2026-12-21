@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261221-BT0E",
+ "dataHora": "2026-12-21T12:44:09.107Z",
+ "placa": "TIP3H98",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Clayton Rangel",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TIP3H98_LA-261221-BT0E_placa.webp",
+  "hodometro": "fotos/2026-12/TIP3H98_LA-261221-BT0E_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "JCPRIME FUNILARIA E PINTURA LTDA",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TIP3H98_LA-261221-BT0E_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TIP3H98_LA-261221-BT0E_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TIP3H98_LA-261221-BT0E_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TIP3H98_LA-261221-BT0E_o-4.webp"
+  }
+ ]
+}
