@@ -1,0 +1,42 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261221-P64O",
+ "dataHora": "2026-12-21T12:25:16.796Z",
+ "placa": "TJS2G67",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "56918",
+ "responsavel": "Valter",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TJS2G67_LA-261221-P64O_placa.webp",
+  "hodometro": "fotos/2026-12/TJS2G67_LA-261221-P64O_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "LBR",
+  "categoria": "Elétrica",
+  "justificativa": "Outro motivo",
+  "justificativaTexto": "Luzes acesas no painel"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TJS2G67_LA-261221-P64O_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TJS2G67_LA-261221-P64O_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TJS2G67_LA-261221-P64O_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TJS2G67_LA-261221-P64O_o-4.webp"
+  }
+ ]
+}
