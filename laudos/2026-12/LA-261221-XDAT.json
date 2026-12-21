@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261221-XDAT",
+ "dataHora": "2026-12-21T14:56:00.686Z",
+ "placa": "UBC0D61",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Thiago",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBC0D61_LA-261221-XDAT_placa.webp",
+  "hodometro": "fotos/2026-12/UBC0D61_LA-261221-XDAT_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Interna",
+ "oficina": {
+  "nome": "REVOLUTION",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UBC0D61_LA-261221-XDAT_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UBC0D61_LA-261221-XDAT_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UBC0D61_LA-261221-XDAT_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UBC0D61_LA-261221-XDAT_o-4.webp"
+  }
+ ]
+}
