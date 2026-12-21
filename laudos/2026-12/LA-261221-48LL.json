@@ -1,0 +1,42 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261221-48LL",
+ "dataHora": "2026-12-21T19:37:13.648Z",
+ "placa": "VDC6G94",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Thiago",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/VDC6G94_LA-261221-48LL_placa.webp",
+  "hodometro": "fotos/2026-12/VDC6G94_LA-261221-48LL_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Interna",
+ "oficina": {
+  "nome": "CSS WV HELIO PELEGRINO",
+  "categoria": "Mecânica",
+  "justificativa": "Outro motivo",
+  "justificativaTexto": "Km baixo"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/VDC6G94_LA-261221-48LL_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/VDC6G94_LA-261221-48LL_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/VDC6G94_LA-261221-48LL_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/VDC6G94_LA-261221-48LL_o-4.webp"
+  }
+ ]
+}
