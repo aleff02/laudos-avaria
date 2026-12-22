@@ -1,0 +1,30 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261221-529B",
+ "dataHora": "2026-12-22T02:26:15.573Z",
+ "placa": "ABC1D23",
+ "loja": "Americana",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "45320",
+ "responsavel": "Teste Silva",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/ABC1D23_LA-261221-529B_placa.webp",
+  "hodometro": "fotos/2026-12/ABC1D23_LA-261221-529B_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Capô",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Amassado",
+   "severidade": "Leve",
+   "motivo": "Risco à segurança",
+   "descricao": "",
+   "fotos": [],
+   "id": "LA-261221-529B-1",
+   "status": "Pendente"
+  }
+ ]
+}
