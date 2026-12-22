@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261222-BL05",
+ "dataHora": "2026-12-22T16:24:33.976Z",
+ "placa": "TIQ7I56",
+ "loja": "Campinas - Shopping Parque Dom Pedro",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "",
+ "responsavel": "Clodoaldo Oliveira",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TIQ7I56_LA-261222-BL05_placa.webp",
+  "hodometro": "fotos/2026-12/TIQ7I56_LA-261222-BL05_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Tampa traseira / porta-malas",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Amassado",
+   "severidade": "Moderada",
+   "motivo": "Impede a locação",
+   "descricao": "Tampa do porta malas não fecha",
+   "fotos": [
+    "fotos/2026-12/TIQ7I56_LA-261222-BL05_1-1.webp"
+   ],
+   "id": "LA-261222-BL05-1",
+   "status": "Pendente"
+  }
+ ]
+}
