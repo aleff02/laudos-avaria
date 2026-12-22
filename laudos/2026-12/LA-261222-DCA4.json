@@ -1,0 +1,42 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261222-DCA4",
+ "dataHora": "2026-12-22T15:53:12.460Z",
+ "placa": "SUW7A83",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "77651",
+ "responsavel": "Michael",
+ "obs": "Veículo retirado por Clayton oficina Kairos",
+ "fotosId": {
+  "placa": "fotos/2026-12/SUW7A83_LA-261222-DCA4_placa.webp",
+  "hodometro": "fotos/2026-12/SUW7A83_LA-261222-DCA4_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "KAIROS ( CLAYTON )",
+  "categoria": "Mecânica",
+  "justificativa": "Outro motivo",
+  "justificativaTexto": "Garantia ar condicionado"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/SUW7A83_LA-261222-DCA4_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/SUW7A83_LA-261222-DCA4_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/SUW7A83_LA-261222-DCA4_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/SUW7A83_LA-261222-DCA4_o-4.webp"
+  }
+ ]
+}
