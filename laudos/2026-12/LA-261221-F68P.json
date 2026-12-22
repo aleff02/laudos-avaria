@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261221-F68P",
+ "dataHora": "2026-12-22T02:31:50.157Z",
+ "placa": "DEF2E34",
+ "loja": "Americana",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "",
+ "responsavel": "Teste Silva",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/DEF2E34_LA-261221-F68P_placa.webp",
+  "hodometro": "fotos/2026-12/DEF2E34_LA-261221-F68P_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "*** OFICINA INTERNA - EXPRESS AUTOMOTIVE",
+  "categoria": "Mecânica"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/DEF2E34_LA-261221-F68P_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/DEF2E34_LA-261221-F68P_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/DEF2E34_LA-261221-F68P_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/DEF2E34_LA-261221-F68P_o-4.webp"
+  }
+ ]
+}
