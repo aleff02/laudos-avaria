@@ -1,0 +1,46 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261222-H9WE",
+ "dataHora": "2026-12-22T15:13:52.366Z",
+ "placa": "RMM3I10",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "96006",
+ "responsavel": "Michael",
+ "obs": "Seguira via plataforma para lbr car",
+ "fotosId": {
+  "placa": "fotos/2026-12/RMM3I10_LA-261222-H9WE_placa.webp",
+  "hodometro": "fotos/2026-12/RMM3I10_LA-261222-H9WE_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "LBR CAR",
+  "categoria": "Mecânica",
+  "justificativa": "Recusa da Victore",
+  "justificativaTexto": "Veículo seguira de via plataforma para oficina lbr car"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/RMM3I10_LA-261222-H9WE_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/RMM3I10_LA-261222-H9WE_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/RMM3I10_LA-261222-H9WE_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/RMM3I10_LA-261222-H9WE_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/RMM3I10_LA-261222-H9WE_o-5.webp"
+  }
+ ]
+}
