@@ -1,0 +1,35 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261222-TD3O",
+ "dataHora": "2026-12-22T14:18:04.411Z",
+ "placa": "UWP0F00",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "000012",
+ "responsavel": "Michael",
+ "obs": "CPA BRASKAN",
+ "fotosId": {
+  "placa": "fotos/2026-12/UWP0F00_LA-261222-TD3O_placa.webp",
+  "hodometro": "fotos/2026-12/UWP0F00_LA-261222-TD3O_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Outros",
+   "categoria": "Outros",
+   "fornecedor": "Outros",
+   "tipo": "Outro",
+   "severidade": "Moderada",
+   "motivo": "Estética / imagem",
+   "descricao": "Veículo CPA Braskan",
+   "fotos": [
+    "fotos/2026-12/UWP0F00_LA-261222-TD3O_1-1.webp",
+    "fotos/2026-12/UWP0F00_LA-261222-TD3O_1-2.webp",
+    "fotos/2026-12/UWP0F00_LA-261222-TD3O_1-3.webp",
+    "fotos/2026-12/UWP0F00_LA-261222-TD3O_1-4.webp"
+   ],
+   "id": "LA-261222-TD3O-1",
+   "status": "Pendente"
+  }
+ ]
+}
