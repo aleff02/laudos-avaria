@@ -1,0 +1,83 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261222-CO9M",
+ "dataHora": "2026-12-22T20:40:28.245Z",
+ "placa": "TBL4C10",
+ "loja": "Limeira",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "99999",
+ "responsavel": "Aleff lopes",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/TBL4C10_LA-261222-CO9M_placa.webp",
+  "hodometro": "fotos/2026-12/TBL4C10_LA-261222-CO9M_hodometro.webp"
+ },
+ "tipo": "desmob",
+ "avarias": [],
+ "des": {
+  "sentido": "Envio",
+  "saida": "2026-12-22",
+  "chegada": "2026-12-22",
+  "origem": "Limeira",
+  "destino": "Termo dal",
+  "modelo": "Hb20",
+  "cor": "Prata",
+  "ano": "2026",
+  "combustivel": "Vazio",
+  "danos": {},
+  "pneus": {
+   "dd": "bom",
+   "de": "bom",
+   "es": "bom",
+   "td": "bom",
+   "te": "bom"
+  },
+  "acessorios": {
+   "Chave contato": "S",
+   "Chave reserva": "S",
+   "Tampão porta-malas": "S",
+   "Tapetes": "S",
+   "Para-brisa diant.": "S",
+   "Bateria": "S",
+   "Limpador diant.": "S",
+   "Limpador tras.": "S",
+   "Bancos": "S",
+   "Rádio": "S",
+   "Alto falantes": "S",
+   "Ar-condicionado": "S",
+   "Multimídia/GPS": "S",
+   "Painel": "S",
+   "Documento": "S",
+   "Manual veículo": "S",
+   "Retrovisores": "S",
+   "Frisos laterais": "S",
+   "Antena externa": "S",
+   "Farol de milha": "S",
+   "Rodas": "S",
+   "Calotas": "S",
+   "Chave de roda": "S",
+   "Macaco": "S",
+   "Triângulo": "S",
+   "Extintor": "S"
+  },
+  "obs": "Sem motor",
+  "fotos": [
+   "fotos/2026-12/TBL4C10_LA-261222-CO9M_des-1.webp",
+   "fotos/2026-12/TBL4C10_LA-261222-CO9M_des-2.webp",
+   "fotos/2026-12/TBL4C10_LA-261222-CO9M_des-3.webp",
+   "fotos/2026-12/TBL4C10_LA-261222-CO9M_des-4.webp"
+  ],
+  "transportador": {
+   "nome": "Alexandre",
+   "rg": "46585520966",
+   "assinatura": "fotos/2026-12/TBL4C10_LA-261222-CO9M_ass-transp.png",
+   "cnh": "fotos/2026-12/TBL4C10_LA-261222-CO9M_cnh.webp"
+  },
+  "responsavel": {
+   "org": "RAC",
+   "nome": "Aleff lopes",
+   "rg": "43243205x",
+   "assinatura": "fotos/2026-12/TBL4C10_LA-261222-CO9M_ass-resp.png"
+  }
+ }
+}
