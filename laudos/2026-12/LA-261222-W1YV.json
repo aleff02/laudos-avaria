@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261222-W1YV",
+ "dataHora": "2026-12-22T18:37:24.131Z",
+ "placa": "UAY0J75",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "29213",
+ "responsavel": "Michael",
+ "obs": "Veículo retirado por Clayton oficina Kairos",
+ "fotosId": {
+  "placa": "fotos/2026-12/UAY0J75_LA-261222-W1YV_placa.webp",
+  "hodometro": "fotos/2026-12/UAY0J75_LA-261222-W1YV_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "2002 HP",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UAY0J75_LA-261222-W1YV_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UAY0J75_LA-261222-W1YV_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UAY0J75_LA-261222-W1YV_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UAY0J75_LA-261222-W1YV_o-4.webp"
+  }
+ ]
+}
