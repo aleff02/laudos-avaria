@@ -1,0 +1,29 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261221-JGG9",
+ "dataHora": "2026-12-22T02:21:52.676Z",
+ "placa": "ABC1D23",
+ "loja": "Americana",
+ "regional": "RAC_SP_CAMPINAS",
+ "km": "45320",
+ "responsavel": "Teste Silva",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/ABC1D23_LA-261221-JGG9_placa.webp",
+  "hodometro": "fotos/2026-12/ABC1D23_LA-261221-JGG9_hodometro.webp"
+ },
+ "tipo": "moover",
+ "avarias": [],
+ "moover": {
+  "condutor": {
+   "nome": "Carlos Souza",
+   "cnh": "fotos/2026-12/ABC1D23_LA-261221-JGG9_cnh.webp",
+   "assinatura": "fotos/2026-12/ABC1D23_LA-261221-JGG9_ass-cond.png"
+  },
+  "liberador": {
+   "nome": "Teste Silva",
+   "cracha": "fotos/2026-12/ABC1D23_LA-261221-JGG9_cracha.webp",
+   "assinatura": "fotos/2026-12/ABC1D23_LA-261221-JGG9_ass-lib.png"
+  }
+ }
+}
