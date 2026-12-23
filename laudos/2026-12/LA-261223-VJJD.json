@@ -1,0 +1,32 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261223-VJJD",
+ "dataHora": "2026-12-23T18:10:35.274Z",
+ "placa": "SUA7I93",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "",
+ "responsavel": "Felipe Leão",
+ "obs": "Colisão traseira \nFornecedor JCPRIME",
+ "fotosId": {
+  "placa": "fotos/2026-12/SUA7I93_LA-261223-VJJD_placa.webp",
+  "hodometro": "fotos/2026-12/SUA7I93_LA-261223-VJJD_hodometro.webp"
+ },
+ "tipo": "loja",
+ "avarias": [
+  {
+   "peca": "Para-choque traseiro",
+   "categoria": "Funilaria e Pintura",
+   "fornecedor": "Funilaria e Pintura",
+   "tipo": "Amassado",
+   "severidade": "Grave",
+   "motivo": "Avaria de cliente (cobrança)",
+   "descricao": "Colisão traseira",
+   "fotos": [
+    "fotos/2026-12/SUA7I93_LA-261223-VJJD_1-1.webp"
+   ],
+   "id": "LA-261223-VJJD-1",
+   "status": "Pendente"
+  }
+ ]
+}
