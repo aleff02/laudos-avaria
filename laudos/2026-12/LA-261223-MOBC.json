@@ -1,0 +1,88 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261223-MOBC",
+ "dataHora": "2026-12-23T16:17:02.375Z",
+ "placa": "SSV3C54",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "80640",
+ "responsavel": "Michael",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/SSV3C54_LA-261223-MOBC_placa.webp",
+  "hodometro": "fotos/2026-12/SSV3C54_LA-261223-MOBC_hodometro.webp"
+ },
+ "tipo": "desmob",
+ "avarias": [],
+ "des": {
+  "sentido": "Envio",
+  "saida": "2026-12-23",
+  "chegada": "",
+  "origem": "SP - Congonhas - Estacionamento do Aeroporto",
+  "destino": "Semi novos Americana",
+  "modelo": "Tcross",
+  "cor": "Cinza",
+  "ano": "",
+  "combustivel": "Cheio",
+  "danos": {
+   "teto": "R"
+  },
+  "pneus": {
+   "dd": "bom",
+   "de": "bom",
+   "es": "bom",
+   "td": "bom",
+   "te": "bom"
+  },
+  "acessorios": {
+   "Chave contato": "S",
+   "Chave reserva": "N",
+   "Tampão porta-malas": "S",
+   "Tapetes": "S",
+   "Para-brisa diant.": "S",
+   "Bateria": "S",
+   "Limpador diant.": "S",
+   "Limpador tras.": "S",
+   "Bancos": "S",
+   "Rádio": "S",
+   "Alto falantes": "S",
+   "Ar-condicionado": "S",
+   "Multimídia/GPS": "N",
+   "Painel": "S",
+   "Documento": "N",
+   "Manual veículo": "S",
+   "Retrovisores": "S",
+   "Antena externa": "S",
+   "Frisos laterais": "S",
+   "Rodas": "S",
+   "Calotas": "N",
+   "Chave de roda": "S",
+   "Macaco": "S",
+   "Triângulo": "S",
+   "Extintor": "N",
+   "Farol de milha": "S"
+  },
+  "obs": "Coleta Semi novos Americana",
+  "fotos": [
+   "fotos/2026-12/SSV3C54_LA-261223-MOBC_des-1.webp",
+   "fotos/2026-12/SSV3C54_LA-261223-MOBC_des-2.webp",
+   "fotos/2026-12/SSV3C54_LA-261223-MOBC_des-3.webp",
+   "fotos/2026-12/SSV3C54_LA-261223-MOBC_des-4.webp",
+   "fotos/2026-12/SSV3C54_LA-261223-MOBC_des-5.webp",
+   "fotos/2026-12/SSV3C54_LA-261223-MOBC_des-6.webp",
+   "fotos/2026-12/SSV3C54_LA-261223-MOBC_des-7.webp"
+  ],
+  "transportador": {
+   "nome": "Paulo silva",
+   "rg": "30166632",
+   "assinatura": "fotos/2026-12/SSV3C54_LA-261223-MOBC_ass-transp.png",
+   "cnh": "fotos/2026-12/SSV3C54_LA-261223-MOBC_cnh.webp"
+  },
+  "responsavel": {
+   "org": "RAC",
+   "nome": "Michael",
+   "rg": "30108434",
+   "assinatura": "fotos/2026-12/SSV3C54_LA-261223-MOBC_ass-resp.png"
+  }
+ }
+}
