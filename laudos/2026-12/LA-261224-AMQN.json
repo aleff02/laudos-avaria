@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261224-AMQN",
+ "dataHora": "2026-12-24T15:10:52.882Z",
+ "placa": "UBZ9G34",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "23713",
+ "responsavel": "Valter",
+ "obs": "Tampa do porta malas desalinhada",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBZ9G34_LA-261224-AMQN_placa.webp",
+  "hodometro": "fotos/2026-12/UBZ9G34_LA-261224-AMQN_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "DR PARK",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UBZ9G34_LA-261224-AMQN_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UBZ9G34_LA-261224-AMQN_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UBZ9G34_LA-261224-AMQN_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UBZ9G34_LA-261224-AMQN_o-4.webp"
+  }
+ ]
+}
