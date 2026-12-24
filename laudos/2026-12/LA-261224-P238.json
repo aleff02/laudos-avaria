@@ -1,0 +1,44 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261224-P238",
+ "dataHora": "2026-12-24T10:43:03.576Z",
+ "placa": "TXA0A29",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "39965",
+ "responsavel": "Valter",
+ "obs": "Sem amebas as calotas dianteira, para-choque dianteiro lado direito danificado",
+ "fotosId": {
+  "placa": "fotos/2026-12/TXA0A29_LA-261224-P238_placa.webp",
+  "hodometro": "fotos/2026-12/TXA0A29_LA-261224-P238_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "JC PRIME",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TXA0A29_LA-261224-P238_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TXA0A29_LA-261224-P238_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TXA0A29_LA-261224-P238_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TXA0A29_LA-261224-P238_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/TXA0A29_LA-261224-P238_o-5.webp"
+  }
+ ]
+}
