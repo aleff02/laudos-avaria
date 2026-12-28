@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261228-07R3",
+ "dataHora": "2026-12-28T14:06:03.635Z",
+ "placa": "EOB4C72",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "49278",
+ "responsavel": "Michael",
+ "obs": "Para-choque dianteiro e freio de mão",
+ "fotosId": {
+  "placa": "fotos/2026-12/EOB4C72_LA-261228-07R3_placa.webp",
+  "hodometro": "fotos/2026-12/EOB4C72_LA-261228-07R3_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "2002 HP",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/EOB4C72_LA-261228-07R3_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/EOB4C72_LA-261228-07R3_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/EOB4C72_LA-261228-07R3_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/EOB4C72_LA-261228-07R3_o-4.webp"
+  }
+ ]
+}
