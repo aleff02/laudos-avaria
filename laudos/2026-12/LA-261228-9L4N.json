@@ -1,0 +1,44 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261228-9L4N",
+ "dataHora": "2026-12-28T14:30:54.421Z",
+ "placa": "UOX6D72",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "2268",
+ "responsavel": "Michael",
+ "obs": "Porta dianteira direita amassada",
+ "fotosId": {
+  "placa": "fotos/2026-12/UOX6D72_LA-261228-9L4N_placa.webp",
+  "hodometro": "fotos/2026-12/UOX6D72_LA-261228-9L4N_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "MORETTI SOLUCOES AUTOMOTIVAS",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UOX6D72_LA-261228-9L4N_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UOX6D72_LA-261228-9L4N_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UOX6D72_LA-261228-9L4N_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UOX6D72_LA-261228-9L4N_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/UOX6D72_LA-261228-9L4N_o-5.webp"
+  }
+ ]
+}
