@@ -1,0 +1,44 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261228-GBP1",
+ "dataHora": "2026-12-28T12:05:49.797Z",
+ "placa": "TEA2B09",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "63003",
+ "responsavel": "Valter",
+ "obs": "Porta do passageiro lado direito ralada e amassada",
+ "fotosId": {
+  "placa": "fotos/2026-12/TEA2B09_LA-261228-GBP1_placa.webp",
+  "hodometro": "fotos/2026-12/TEA2B09_LA-261228-GBP1_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "JC PRIME",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/TEA2B09_LA-261228-GBP1_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/TEA2B09_LA-261228-GBP1_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/TEA2B09_LA-261228-GBP1_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/TEA2B09_LA-261228-GBP1_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/TEA2B09_LA-261228-GBP1_o-5.webp"
+  }
+ ]
+}
