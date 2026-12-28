@@ -1,0 +1,40 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261228-RQN1",
+ "dataHora": "2026-12-28T14:28:35.656Z",
+ "placa": "VDD7I32",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "476",
+ "responsavel": "Michael",
+ "obs": "Colisão frontal",
+ "fotosId": {
+  "placa": "fotos/2026-12/VDD7I32_LA-261228-RQN1_placa.webp",
+  "hodometro": "fotos/2026-12/VDD7I32_LA-261228-RQN1_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "MORETTI",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/VDD7I32_LA-261228-RQN1_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/VDD7I32_LA-261228-RQN1_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/VDD7I32_LA-261228-RQN1_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/VDD7I32_LA-261228-RQN1_o-4.webp"
+  }
+ ]
+}
