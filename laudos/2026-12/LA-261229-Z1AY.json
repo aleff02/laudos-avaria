@@ -1,0 +1,48 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261229-Z1AY",
+ "dataHora": "2026-12-29T13:49:15.110Z",
+ "placa": "UOR4H59",
+ "loja": "SP - Washington Luiz",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "168",
+ "responsavel": "Valter",
+ "obs": "Porta do passageiro lado esquerdo ralada",
+ "fotosId": {
+  "placa": "fotos/2026-12/UOR4H59_LA-261229-Z1AY_placa.webp",
+  "hodometro": "fotos/2026-12/UOR4H59_LA-261229-Z1AY_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "REVOLUTION",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UOR4H59_LA-261229-Z1AY_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UOR4H59_LA-261229-Z1AY_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UOR4H59_LA-261229-Z1AY_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UOR4H59_LA-261229-Z1AY_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/UOR4H59_LA-261229-Z1AY_o-5.webp"
+  },
+  {
+   "pos": "Foto extra 2",
+   "foto": "fotos/2026-12/UOR4H59_LA-261229-Z1AY_o-6.webp"
+  }
+ ]
+}
