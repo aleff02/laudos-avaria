@@ -1,0 +1,42 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261230-1TPI",
+ "dataHora": "2026-12-30T18:18:02.932Z",
+ "placa": "UBC5C51",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "27187",
+ "responsavel": "Michael",
+ "obs": "",
+ "fotosId": {
+  "placa": "fotos/2026-12/UBC5C51_LA-261230-1TPI_placa.webp",
+  "hodometro": "fotos/2026-12/UBC5C51_LA-261230-1TPI_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "MENEZES",
+  "categoria": "Mecânica",
+  "justificativa": "Recusa da Victore",
+  "justificativaTexto": "Veículo sem aceleração"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UBC5C51_LA-261230-1TPI_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UBC5C51_LA-261230-1TPI_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UBC5C51_LA-261230-1TPI_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UBC5C51_LA-261230-1TPI_o-4.webp"
+  }
+ ]
+}
