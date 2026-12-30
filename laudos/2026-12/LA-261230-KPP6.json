@@ -1,0 +1,44 @@
+{
+ "action": "laudo",
+ "protocolo": "LA-261230-KPP6",
+ "dataHora": "2026-12-30T18:49:30.145Z",
+ "placa": "UED8E97",
+ "loja": "SP - Congonhas - Estacionamento do Aeroporto",
+ "regional": "RAC_SP_CAPITAL",
+ "km": "44564",
+ "responsavel": "Michael",
+ "obs": "Paralama e para-choque dianteiros",
+ "fotosId": {
+  "placa": "fotos/2026-12/UED8E97_LA-261230-KPP6_placa.webp",
+  "hodometro": "fotos/2026-12/UED8E97_LA-261230-KPP6_hodometro.webp"
+ },
+ "tipo": "oficina",
+ "origem": "Cliente",
+ "oficina": {
+  "nome": "2002 HP",
+  "categoria": "Funilaria e Pintura"
+ },
+ "avarias": [],
+ "fotos360": [
+  {
+   "pos": "Frente",
+   "foto": "fotos/2026-12/UED8E97_LA-261230-KPP6_o-1.webp"
+  },
+  {
+   "pos": "Lateral direita",
+   "foto": "fotos/2026-12/UED8E97_LA-261230-KPP6_o-2.webp"
+  },
+  {
+   "pos": "Traseira",
+   "foto": "fotos/2026-12/UED8E97_LA-261230-KPP6_o-3.webp"
+  },
+  {
+   "pos": "Lateral esquerda",
+   "foto": "fotos/2026-12/UED8E97_LA-261230-KPP6_o-4.webp"
+  },
+  {
+   "pos": "Foto extra 1",
+   "foto": "fotos/2026-12/UED8E97_LA-261230-KPP6_o-5.webp"
+  }
+ ]
+}
